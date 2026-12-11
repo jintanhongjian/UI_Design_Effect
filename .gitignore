@@ -1,0 +1,4 @@
+# Local browser archives may contain session data.
+*.html
+*.htm
+*_files/

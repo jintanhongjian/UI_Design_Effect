@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
-  <meta name="description" content="60 种 UI 视觉与交互效果的本地图鉴，包含术语说明、参考图片、代码和 AI 提示词。">
+  <meta name="description" content="UI 视觉与交互效果本地图鉴，包含术语说明、参考图片、代码和 AI 提示词。">
   <title>UI Atlas · 界面效果图鉴</title>
   <link rel="stylesheet" href="styles.css">
   <script src="catalog-data.js" defer></script>
@@ -74,7 +74,7 @@
             <div class="gallery-bottom"><p id="image-caption"></p><span id="image-position" class="mono"></span></div>
             <div id="thumbnails" class="thumbnails" role="group" aria-label="切换参考图片"></div>
           </div>
-          <p class="disclaimer">图片为原网页的搜索缩略图，仅作视觉参考，并非代码实测截图。版权归原作者，再利用前请核实授权。</p>
+          <p class="disclaimer" id="image-disclaimer"></p>
         </section>
         <section id="code" aria-labelledby="code-heading">
           <div class="section-heading"><h2 id="code-heading"><span class="heading-mark" aria-hidden="true"></span>代码示例</h2><span id="code-count" class="section-note"></span></div>
@@ -82,7 +82,7 @@
             <div class="code-toolbar"><div id="code-tabs" role="tablist" aria-label="代码片段"></div><button id="copy-code" class="copy-button" type="button">复制代码</button></div>
             <div id="code-content" role="tabpanel" tabindex="0"><pre><code id="code-text"></code></pre></div>
           </div>
-          <p class="disclaimer">保留原始代码片段；未在此页面执行。使用前请补齐组件结构、依赖与状态管理，并验证浏览器兼容性。</p>
+          <p class="disclaimer">代码不会在图鉴页面中执行。原始条目可能仅含片段；新增示例为独立 HTML。使用前请验证可访问性、浏览器兼容性和业务逻辑。</p>
           <div class="analysis-card"><h3>效果解析</h3><p id="analysis"></p></div>
           <div class="caution"><span aria-hidden="true">ⓘ</span><p id="caution"></p></div>
         </section>
@@ -94,7 +94,7 @@
           <div class="ai-bottom"><span>整理补充的提示词模板 · 非实测结果</span><button id="copy-prompt" class="copy-button" type="button">复制提示词 ↗</button></div>
         </section>
         <div class="effect-pagination"><a id="previous-effect"><span>← 上一个效果</span><strong></strong></a><a id="next-effect"><span>下一个效果 →</span><strong></strong></a></div>
-        <footer class="page-footer"><span>UI ATLAS <span aria-hidden="true">/</span> 60 种视觉与交互灵感</span><span>为设计与开发而整理</span></footer>
+        <footer class="page-footer"><span>UI ATLAS <span aria-hidden="true">/</span> <span id="footer-count"></span> 种视觉与交互灵感</span><span>为设计与开发而整理</span></footer>
       </main>
       <noscript><p class="fatal-error">此图鉴需要启用 JavaScript。你也可以直接阅读 <a href="UI设计效果术语手册.md">Markdown 完整手册</a>。</p></noscript>
       <p class="fatal-error" id="fatal-error" role="alert" hidden></p>

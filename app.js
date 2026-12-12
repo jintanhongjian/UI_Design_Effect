@@ -9,6 +9,7 @@
     return;
   }
   const { effects, categories } = data;
+  $('footer-count').textContent = effects.length;
   const byId = new Map(effects.map(effect => [effect.id, effect]));
   const categoryNames = new Map(categories.map(category => [category.id, category.name]));
   if (/Mac|iPhone|iPad/.test(navigator.platform)) document.querySelector('.search-box kbd').textContent = '⌘ K';
@@ -136,6 +137,9 @@
     $('effect-category').textContent = categoryNames.get(effect.categoryId);
     $('effect-languages').textContent = [...new Set(effect.codes.map(code => code.language.toUpperCase()))].join(' / ');
     $('image-count').textContent = `${effect.images.length} 张参考图`;
+    $('image-disclaimer').textContent = effect.images[0].src.startsWith('UI设计效果术语手册_示意图/')
+      ? '此图为本项目制作的代码示例截图，部分交互或动态效果展示的是静态状态。'
+      : '图片为原网页的搜索缩略图，仅作视觉参考，并非代码实测截图。版权归原作者，再利用前请核实授权。';
     for (const field of ['description', 'analysis', 'technology', 'usage', 'caution']) {
       $(field).textContent = effect[field];
     }
@@ -162,7 +166,7 @@
       return tab;
     });
     $('code-tabs').replaceChildren(...tabs);
-    $('code-count').textContent = `${effect.codes.length} 个原始代码片段`;
+    $('code-count').textContent = `${effect.codes.length} 个代码示例`;
     $('ai-keyword').textContent = effect.english;
     $('ai-prompt').textContent = `设计一个适用于${effect.usage}的界面，采用 ${effect.english}（${effect.name}）效果。使用深色半透明材质、克制的蓝紫色环境光与清晰的层级。核心实现可参考 ${effect.technology}。包含默认、悬停、聚焦、禁用和移动端状态，保持文字对比度，支持键盘操作与 prefers-reduced-motion。请提供语义化 HTML、CSS 和必要的 JavaScript 完整示例，并说明浏览器兼容性与性能注意事项。`;
     setPagination('previous-effect', effects[effect.number - 2]);

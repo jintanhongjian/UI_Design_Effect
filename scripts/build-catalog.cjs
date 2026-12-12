@@ -47,8 +47,8 @@ function parseCatalog(markdown) {
     const [, technology, usage, caution] = dataRows[index];
     Object.assign(effect, { technology, usage, caution });
   });
-  if (effects.length !== 60 || effects.some((effect, index) => effect.number !== index + 1)) {
-    throw new Error('手册须包含编号连续的 60 个效果。');
+  if (!effects.length || effects.some((effect, index) => effect.number !== index + 1)) {
+    throw new Error('手册须包含从 1 开始连续编号的效果。');
   }
   const ids = categories.flatMap(category => category.effectIds);
   if (ids.length !== effects.length || new Set(ids).size !== effects.length) {

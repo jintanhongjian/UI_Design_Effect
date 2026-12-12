@@ -5,6 +5,16 @@ window.UI_EFFECTS_DATA = {
       "id": "category-1",
       "name": "背景、材质与视觉装饰",
       "effectIds": [
+        "effect-101",
+        "effect-102",
+        "effect-103",
+        "effect-104",
+        "effect-105",
+        "effect-061",
+        "effect-062",
+        "effect-063",
+        "effect-064",
+        "effect-065",
         "effect-001",
         "effect-004",
         "effect-007",
@@ -19,6 +29,20 @@ window.UI_EFFECTS_DATA = {
       "id": "category-2",
       "name": "布局、容器与空间效果",
       "effectIds": [
+        "effect-111",
+        "effect-112",
+        "effect-113",
+        "effect-114",
+        "effect-115",
+        "effect-135",
+        "effect-140",
+        "effect-071",
+        "effect-072",
+        "effect-073",
+        "effect-074",
+        "effect-075",
+        "effect-076",
+        "effect-077",
         "effect-002",
         "effect-010",
         "effect-011",
@@ -35,6 +59,22 @@ window.UI_EFFECTS_DATA = {
       "id": "category-3",
       "name": "按钮、表单与交互反馈",
       "effectIds": [
+        "effect-119",
+        "effect-120",
+        "effect-121",
+        "effect-122",
+        "effect-123",
+        "effect-124",
+        "effect-125",
+        "effect-138",
+        "effect-139",
+        "effect-083",
+        "effect-084",
+        "effect-085",
+        "effect-086",
+        "effect-087",
+        "effect-088",
+        "effect-100",
         "effect-003",
         "effect-008",
         "effect-015",
@@ -52,6 +92,15 @@ window.UI_EFFECTS_DATA = {
       "id": "category-4",
       "name": "导航、路径与界面控件",
       "effectIds": [
+        "effect-131",
+        "effect-132",
+        "effect-133",
+        "effect-134",
+        "effect-078",
+        "effect-079",
+        "effect-080",
+        "effect-081",
+        "effect-082",
         "effect-013",
         "effect-014",
         "effect-026",
@@ -69,6 +118,17 @@ window.UI_EFFECTS_DATA = {
       "id": "category-5",
       "name": "文本、排版与展示",
       "effectIds": [
+        "effect-106",
+        "effect-107",
+        "effect-108",
+        "effect-109",
+        "effect-110",
+        "effect-066",
+        "effect-067",
+        "effect-068",
+        "effect-069",
+        "effect-070",
+        "effect-099",
         "effect-009",
         "effect-020",
         "effect-033",
@@ -82,6 +142,18 @@ window.UI_EFFECTS_DATA = {
       "id": "category-6",
       "name": "状态、加载与数据反馈",
       "effectIds": [
+        "effect-116",
+        "effect-117",
+        "effect-118",
+        "effect-136",
+        "effect-137",
+        "effect-089",
+        "effect-090",
+        "effect-091",
+        "effect-092",
+        "effect-093",
+        "effect-094",
+        "effect-095",
         "effect-005",
         "effect-006",
         "effect-017",
@@ -99,6 +171,14 @@ window.UI_EFFECTS_DATA = {
       "id": "category-7",
       "name": "媒体与图像对比",
       "effectIds": [
+        "effect-126",
+        "effect-127",
+        "effect-128",
+        "effect-129",
+        "effect-130",
+        "effect-096",
+        "effect-097",
+        "effect-098",
         "effect-032",
         "effect-059"
       ]
@@ -3392,6 +3472,1926 @@ window.UI_EFFECTS_DATA = {
       "technology": "scaleX + 动态切换 transform-origin",
       "usage": "顶部导航文本项、文章正文引用链接",
       "caution": "仅适用于单行短链接，多行折行文本建议改用原生 text-underline-offset"
+    },
+    {
+      "id": "effect-061",
+      "number": 61,
+      "name": "极光光带背景",
+      "english": "Aurora Ribbon Background",
+      "categoryId": "category-1",
+      "description": "在深色底层叠加半透明的倾斜光带和柔和模糊，模拟极光穿过夜空的氛围。",
+      "analysis": "两条不同角度的模糊渐变光带叠在深色底面，文字位于上层；截图展示静态状态。",
+      "images": [
+        {
+          "alt": "极光光带背景代码示例截图",
+          "src": "UI设计效果术语手册_示意图/061.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Aurora Ribbon Background</title>\n<style>\n*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 50% 20%,#263655,#101727 75%);color:#f3f6ff;font:16px/1.5 \"Segoe UI\",sans-serif}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}\n.aurora{position:relative;overflow:hidden;width:600px;height:300px;background:#0b1533;border-radius:20px;display:grid;place-content:center;text-align:center}.aurora:before,.aurora:after{content:\"\";position:absolute;width:570px;height:100px;left:-30px;top:50px;transform:rotate(-18deg);filter:blur(35px);background:linear-gradient(90deg,transparent,#3ce1c4,#7778fb,transparent)}.aurora:after{top:160px;transform:rotate(12deg);opacity:.55}.aurora b,.aurora small{position:relative;letter-spacing:.25em}.aurora small{margin-top:10px;color:#b9d1e9}\n</style>\n</head>\n<body>\n<div class=\"aurora\"><span></span><b>AFTER DARK</b><small>Light in motion</small></div>\n</body>\n</html>"
+        }
+      ],
+      "technology": "渐变光带 + filter: blur",
+      "usage": "首屏、深色面板背景",
+      "caution": "模糊层面积过大时可能增加渲染开销。"
+    },
+    {
+      "id": "effect-062",
+      "number": 62,
+      "name": "透明棋盘格背景",
+      "english": "Transparency Checkerboard",
+      "categoryId": "category-1",
+      "description": "使用交错方格表现透明区域，帮助区分透明像素与纯色像素。",
+      "analysis": "棋盘格通过两层错位渐变生成；蓝色半透明色块让底纹透出。",
+      "images": [
+        {
+          "alt": "透明棋盘格背景代码示例截图",
+          "src": "UI设计效果术语手册_示意图/062.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Transparency Checkerboard</title>\n<style>\n*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 50% 20%,#263655,#101727 75%);color:#f3f6ff;font:16px/1.5 \"Segoe UI\",sans-serif}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}\n.checker{width:560px;height:300px;border-radius:18px;display:grid;place-content:center;justify-items:center;gap:20px;background-color:#edf0f7;background-image:linear-gradient(45deg,#c8cfdd 25%,transparent 25%,transparent 75%,#c8cfdd 75%),linear-gradient(45deg,#c8cfdd 25%,transparent 25%,transparent 75%,#c8cfdd 75%);background-size:32px 32px;background-position:0 0,16px 16px}.swatch{width:170px;height:110px;border-radius:15px;background:#5774ee80;border:2px solid white}.checker span{color:#34415d;font-weight:700}\n</style>\n</head>\n<body>\n<div class=\"checker\"><div class=\"swatch\"></div><span>50% opacity</span></div>\n</body>\n</html>"
+        }
+      ],
+      "technology": "双层线性渐变",
+      "usage": "图像编辑器、颜色选择器",
+      "caution": "方格仅作为透明度提示，不应替代文字标签。"
+    },
+    {
+      "id": "effect-063",
+      "number": 63,
+      "name": "斜纹警示背景",
+      "english": "Diagonal Stripe Pattern",
+      "categoryId": "category-1",
+      "description": "以重复斜纹为区域添加施工、占位或警示语义。",
+      "analysis": "容器外框由重复线性渐变绘制，内部深色面板保证信息清晰。",
+      "images": [
+        {
+          "alt": "斜纹警示背景代码示例截图",
+          "src": "UI设计效果术语手册_示意图/063.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Diagonal Stripe Pattern</title>\n<style>\n*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 50% 20%,#263655,#101727 75%);color:#f3f6ff;font:16px/1.5 \"Segoe UI\",sans-serif}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}\n.stripe{width:560px;padding:20px;border-radius:16px;background:repeating-linear-gradient(135deg,#d9aa47 0 15px,#24273b 15px 30px)}.stripe div{padding:42px;text-align:center;background:#171d2d;border-radius:9px}.stripe strong{letter-spacing:.16em;color:#ffdd96}.stripe p{color:#c6cddd}\n</style>\n</head>\n<body>\n<div class=\"stripe\"><div><strong>MAINTENANCE</strong><p>Scheduled update in progress</p></div></div>\n</body>\n</html>"
+        }
+      ],
+      "technology": "repeating-linear-gradient",
+      "usage": "维护提示、受限区域",
+      "caution": "不要仅用颜色传达警示，需配文字。"
+    },
+    {
+      "id": "effect-064",
+      "number": 64,
+      "name": "聚光径向背景",
+      "english": "Radial Spotlight Background",
+      "categoryId": "category-1",
+      "description": "将单一径向高光放置在页面上方，突出中央内容而不改变组件结构。",
+      "analysis": "顶部径向渐变向四周衰减，形成稳定的光源中心。",
+      "images": [
+        {
+          "alt": "聚光径向背景代码示例截图",
+          "src": "UI设计效果术语手册_示意图/064.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Radial Spotlight Background</title>\n<style>\n*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 50% 20%,#263655,#101727 75%);color:#f3f6ff;font:16px/1.5 \"Segoe UI\",sans-serif}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}\n.spot{width:600px;padding:80px 30px;text-align:center;border-radius:20px;background:radial-gradient(ellipse at 50% 0,#475bb3 0%,#1a2545 42%,#101728 80%)}.spot small{color:#bccbff;letter-spacing:.2em}.spot h1{font-size:38px;margin:12px}.spot p{color:#bcc7df}\n</style>\n</head>\n<body>\n<div class=\"spot\"><small>INTRODUCING</small><h1>Make ideas visible.</h1><p>A focused space for your next project.</p></div>\n</body>\n</html>"
+        }
+      ],
+      "technology": "radial-gradient + 背景色",
+      "usage": "产品介绍、登录页",
+      "caution": "检查高光处文字对比度。"
+    },
+    {
+      "id": "effect-065",
+      "number": 65,
+      "name": "半色调点阵背景",
+      "english": "Halftone Dot Pattern",
+      "categoryId": "category-1",
+      "description": "通过缩放的圆点网格构建印刷式半色调肌理。",
+      "analysis": "重复圆点被线性遮罩渐隐，右侧密集而左侧为标题留白。",
+      "images": [
+        {
+          "alt": "半色调点阵背景代码示例截图",
+          "src": "UI设计效果术语手册_示意图/065.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Halftone Dot Pattern</title>\n<style>\n*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 50% 20%,#263655,#101727 75%);color:#f3f6ff;font:16px/1.5 \"Segoe UI\",sans-serif}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}\n.halftone{position:relative;overflow:hidden;width:560px;height:300px;border-radius:18px;background:#f7d96c;color:#202034}.halftone div{position:absolute;inset:0;background:radial-gradient(#202034 2.5px,transparent 3px) 0 0/14px 14px;mask-image:linear-gradient(100deg,transparent 25%,#000 85%)}.halftone strong{position:absolute;left:45px;top:55px;font-size:56px;line-height:1;letter-spacing:-.05em}\n</style>\n</head>\n<body>\n<div class=\"halftone\"><div></div><strong>DOT<br>THEORY</strong></div>\n</body>\n</html>"
+        }
+      ],
+      "technology": "radial-gradient + mask-image",
+      "usage": "活动页、复古海报",
+      "caution": "遮罩支持情况需在目标浏览器验证。"
+    },
+    {
+      "id": "effect-066",
+      "number": 66,
+      "name": "描边空心文字",
+      "english": "Outlined Display Text",
+      "categoryId": "category-5",
+      "description": "让文字填充透明并保留轮廓线，形成轻盈的大标题层次。",
+      "analysis": "实心标题与空心描边标题并置，通过填充差异建立层级。",
+      "images": [
+        {
+          "alt": "描边空心文字代码示例截图",
+          "src": "UI设计效果术语手册_示意图/066.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Outlined Display Text</title>\n<style>\n*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 50% 20%,#263655,#101727 75%);color:#f3f6ff;font:16px/1.5 \"Segoe UI\",sans-serif}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}\n.type-card{width:560px;padding:55px;background:#131c36;border-radius:18px}.type-card span,.type-card strong{display:block;font-size:65px;font-weight:800;line-height:1.1}.type-card strong{color:transparent;-webkit-text-stroke:1.5px #adc5ff}.type-card small{display:block;margin-top:18px;color:#9eb1d5;letter-spacing:.2em}\n</style>\n</head>\n<body>\n<div class=\"type-card\"><span>MAKE IT</span><strong>VISIBLE</strong><small>AN OUTLINED EXPRESSION</small></div>\n</body>\n</html>"
+        }
+      ],
+      "technology": "-webkit-text-stroke",
+      "usage": "海报标题、首屏装饰",
+      "caution": "描边文字需确保足够对比度，重要信息应保留可读文字。"
+    },
+    {
+      "id": "effect-067",
+      "number": 67,
+      "name": "长投影文字",
+      "english": "Long Shadow Typography",
+      "categoryId": "category-5",
+      "description": "通过一系列递进偏移的同色文字阴影，营造平面插画式长投影。",
+      "analysis": "逐像素累加阴影将文字向右下方延展；示例用有限层数控制代码规模。",
+      "images": [
+        {
+          "alt": "长投影文字代码示例截图",
+          "src": "UI设计效果术语手册_示意图/067.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Long Shadow Typography</title>\n<style>\n*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 50% 20%,#263655,#101727 75%);color:#f3f6ff;font:16px/1.5 \"Segoe UI\",sans-serif}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}\n.long-shadow{width:560px;height:280px;display:grid;place-items:center;overflow:hidden;background:#efb76e;border-radius:18px}.long-shadow strong{font-size:90px;color:#fff4d8;letter-spacing:.04em;text-shadow:1px 1px #bd704b,2px 2px #bd704b,3px 3px #bd704b,4px 4px #bd704b,5px 5px #bd704b,6px 6px #bd704b,7px 7px #bd704b,8px 8px #bd704b,9px 9px #bd704b,10px 10px #bd704b,11px 11px #bd704b,12px 12px #bd704b}\n</style>\n</head>\n<body>\n<div class=\"long-shadow\"><strong>HELLO</strong></div>\n</body>\n</html>"
+        }
+      ],
+      "technology": "多层 text-shadow",
+      "usage": "活动海报、展示标题",
+      "caution": "投影不应遮挡其他正文。"
+    },
+    {
+      "id": "effect-068",
+      "number": 68,
+      "name": "荧光笔文本高亮",
+      "english": "Marker Text Highlight",
+      "categoryId": "category-5",
+      "description": "用色带模拟荧光笔划过文字，在内容中强调关键短语。",
+      "analysis": "渐变只覆盖文字下部，跨行时每行独立绘制背景。",
+      "images": [
+        {
+          "alt": "荧光笔文本高亮代码示例截图",
+          "src": "UI设计效果术语手册_示意图/068.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Marker Text Highlight</title>\n<style>\n*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 50% 20%,#263655,#101727 75%);color:#f3f6ff;font:16px/1.5 \"Segoe UI\",sans-serif}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}\n.quote{width:530px;padding:44px;background:#f8f6ef;color:#242939;border-radius:18px;font-size:32px;font-weight:700;line-height:1.6}.quote mark{color:inherit;background:linear-gradient(transparent 55%,#f4db70 55% 93%,transparent 93%);box-decoration-break:clone;-webkit-box-decoration-break:clone}\n</style>\n</head>\n<body>\n<div class=\"quote\">Design is about <mark>making things clear</mark>, not just making them beautiful.</div>\n</body>\n</html>"
+        }
+      ],
+      "technology": "linear-gradient + box-decoration-break",
+      "usage": "文章摘要、重点提示",
+      "caution": "不要依赖颜色表达唯一信息。"
+    },
+    {
+      "id": "effect-069",
+      "number": 69,
+      "name": "多行文本省略",
+      "english": "Multiline Text Clamp",
+      "categoryId": "category-5",
+      "description": "限制摘要行数并在内容溢出时以省略号提示还有更多内容。",
+      "analysis": "正文限定三行并隐藏溢出；实际产品仍需提供完整文本入口。",
+      "images": [
+        {
+          "alt": "多行文本省略代码示例截图",
+          "src": "UI设计效果术语手册_示意图/069.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Multiline Text Clamp</title>\n<style>\n*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 50% 20%,#263655,#101727 75%);color:#f3f6ff;font:16px/1.5 \"Segoe UI\",sans-serif}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}\n.excerpt{width:400px;padding:30px;border-radius:18px;background:#253250}.excerpt small{color:#b4c9ff;letter-spacing:.15em}.excerpt h2{margin:12px 0}.excerpt p{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;color:#c5d0e6;line-height:1.7}\n</style>\n</head>\n<body>\n<article class=\"excerpt\"><small>DESIGN NOTES</small><h2>Small details, big impact.</h2><p>Thoughtful interfaces make complex tasks feel simple. Establish clear hierarchy, provide feedback, and give every element room to breathe. Good design is consistent, inclusive, and easy to understand.</p></article>\n</body>\n</html>"
+        }
+      ],
+      "technology": "-webkit-line-clamp",
+      "usage": "卡片摘要、搜索结果",
+      "caution": "完整内容应通过详情页或展开控件提供。"
+    },
+    {
+      "id": "effect-070",
+      "number": 70,
+      "name": "首字下沉排版",
+      "english": "Drop Cap Typography",
+      "categoryId": "category-5",
+      "description": "放大段落首字，让其占据多行高度以形成杂志式阅读开头。",
+      "analysis": "首字浮动并占据多行，正文自然绕排。",
+      "images": [
+        {
+          "alt": "首字下沉排版代码示例截图",
+          "src": "UI设计效果术语手册_示意图/070.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Drop Cap Typography</title>\n<style>\n*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 50% 20%,#263655,#101727 75%);color:#f3f6ff;font:16px/1.5 \"Segoe UI\",sans-serif}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}\n.story{width:480px;background:#f4efe4;color:#303746;padding:36px;border-radius:16px}.story small{letter-spacing:.2em;color:#6b6d74}.story p{font-family:Georgia,serif;font-size:19px;line-height:1.65}.story p::first-letter{float:left;font-size:68px;line-height:.8;padding:8px 9px 0 0;color:#7a5da4}\n</style>\n</head>\n<body>\n<article class=\"story\"><small>THE JOURNAL</small><p>Design is the quiet conversation between a product and the people who use it. Every detail can make that conversation a little clearer.</p></article>\n</body>\n</html>"
+        }
+      ],
+      "technology": "::first-letter + float",
+      "usage": "长文、专题页面",
+      "caution": "中日韩排版应根据字体与行高微调。"
+    },
+    {
+      "id": "effect-071",
+      "number": 71,
+      "name": "瀑布流卡片布局",
+      "english": "Masonry Columns Layout",
+      "categoryId": "category-2",
+      "description": "让高度不一的卡片按列排列，形成紧凑的瀑布流展示。",
+      "analysis": "CSS 多列自动从上到下填充，不同卡片高度形成错落效果。",
+      "images": [
+        {
+          "alt": "瀑布流卡片布局代码示例截图",
+          "src": "UI设计效果术语手册_示意图/071.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Masonry Columns Layout</title>\n<style>\n*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 50% 20%,#263655,#101727 75%);color:#f3f6ff;font:16px/1.5 \"Segoe UI\",sans-serif}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}\n.masonry{width:570px;columns:3;column-gap:12px}.masonry div{break-inside:avoid;margin-bottom:12px;padding:18px;border-radius:12px;background:#33476c;color:#d7e5ff;font-size:20px}.masonry div:nth-child(3n+2){height:135px;background:#575280}.masonry div:nth-child(3n+1){height:85px}.masonry small{font-size:12px;color:#c0cfe7}\n</style>\n</head>\n<body>\n<div class=\"masonry\"><div>01<br><small>Notes</small></div><div>02<br><small>Visual studies</small></div><div>03<br><small>Sketchbook</small></div><div>04<br><small>Inspiration</small></div><div>05<br><small>Collections</small></div><div>06<br><small>Ideas</small></div></div>\n</body>\n</html>"
+        }
+      ],
+      "technology": "CSS columns + break-inside",
+      "usage": "灵感图库、内容墙",
+      "caution": "多列布局按列阅读，需确认键盘和视觉顺序一致。"
+    },
+    {
+      "id": "effect-072",
+      "number": 72,
+      "name": "自适应卡片网格",
+      "english": "Responsive Auto-Fit Grid",
+      "categoryId": "category-2",
+      "description": "卡片根据容器宽度自动增减列数，避免固定断点造成拥挤。",
+      "analysis": "auto-fit 与 minmax 自动计算列数，在窄屏下按可用空间折行。",
+      "images": [
+        {
+          "alt": "自适应卡片网格代码示例截图",
+          "src": "UI设计效果术语手册_示意图/072.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Responsive Auto-Fit Grid</title>\n<style>\n*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 50% 20%,#263655,#101727 75%);color:#f3f6ff;font:16px/1.5 \"Segoe UI\",sans-serif}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}\n.auto-grid{width:min(650px,90vw);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr));gap:14px}.auto-grid div{padding:25px;border:1px solid #6c83b2;border-radius:15px;background:#243451;color:#c6d6f1}.auto-grid b{display:block;margin-top:16px;font-size:35px;color:white}\n</style>\n</head>\n<body>\n<div class=\"auto-grid\"><div>Projects <b>24</b></div><div>In progress <b>08</b></div><div>Completed <b>16</b></div></div>\n</body>\n</html>"
+        }
+      ],
+      "technology": "repeat(auto-fit, minmax())",
+      "usage": "仪表盘、资源列表",
+      "caution": "最小列宽不能超过窄屏可用宽度。"
+    },
+    {
+      "id": "effect-073",
+      "number": 73,
+      "name": "角标缎带卡片",
+      "english": "Corner Ribbon Card",
+      "categoryId": "category-2",
+      "description": "在卡片角落叠加倾斜缎带，突出新品或精选状态。",
+      "analysis": "斜向旋转的标签由卡片裁切边界限制，文字仍可被读取。",
+      "images": [
+        {
+          "alt": "角标缎带卡片代码示例截图",
+          "src": "UI设计效果术语手册_示意图/073.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Corner Ribbon Card</title>\n<style>\n*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 50% 20%,#263655,#101727 75%);color:#f3f6ff;font:16px/1.5 \"Segoe UI\",sans-serif}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}\n.ribbon-card{position:relative;overflow:hidden;width:390px;padding:48px 34px;border-radius:18px;background:#273756}.ribbon-card span{position:absolute;right:-42px;top:25px;width:160px;text-align:center;transform:rotate(45deg);background:#d9bdff;color:#282143;font-size:11px;font-weight:800;letter-spacing:.1em}.ribbon-card h2{margin:0 0 10px}.ribbon-card p{color:#c8d3e8}\n</style>\n</head>\n<body>\n<article class=\"ribbon-card\"><span>FEATURED</span><h2>Studio collection</h2><p>Curated resources for creative work.</p></article>\n</body>\n</html>"
+        }
+      ],
+      "technology": "绝对定位 + rotate",
+      "usage": "商品卡片、模板库",
+      "caution": "状态要以可读文本表达，避免仅用颜色。"
+    },
+    {
+      "id": "effect-074",
+      "number": 74,
+      "name": "卡片底部渐变遮罩",
+      "english": "Card Gradient Scrim",
+      "categoryId": "category-2",
+      "description": "在图片底部叠加深色渐变，使叠放的文字在复杂画面上保持可读。",
+      "analysis": "底部深色渐变覆盖插画背景，文本对比度比直接叠图更稳定。",
+      "images": [
+        {
+          "alt": "卡片底部渐变遮罩代码示例截图",
+          "src": "UI设计效果术语手册_示意图/074.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Card Gradient Scrim</title>\n<style>\n*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 50% 20%,#263655,#101727 75%);color:#f3f6ff;font:16px/1.5 \"Segoe UI\",sans-serif}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}\n.scrim{width:460px;height:260px;display:flex;align-items:end;border-radius:18px;overflow:hidden;background:linear-gradient(to top,#10172bf2,transparent 80%),radial-gradient(circle at 75% 30%,#f2c693 0 9%,transparent 10%),linear-gradient(155deg,#6e8ac8 30%,#455a86 31% 50%,#263d5a 51%)}.scrim div{padding:25px}.scrim small{letter-spacing:.16em;color:#cfddff}.scrim h2{margin:6px 0}.scrim p{margin:0;color:#d4dff2}\n</style>\n</head>\n<body>\n<article class=\"scrim\"><div><small>DESTINATION</small><h2>Beyond the horizon</h2><p>Explore the quiet places.</p></div></article>\n</body>\n</html>"
+        }
+      ],
+      "technology": "linear-gradient 遮罩",
+      "usage": "媒体卡片、相册封面",
+      "caution": "应验证整张图片上的文字对比度。"
+    },
+    {
+      "id": "effect-075",
+      "number": 75,
+      "name": "交叠卡片组",
+      "english": "Overlapping Card Stack",
+      "categoryId": "category-2",
+      "description": "以错位的平面卡片表达一个可浏览的集合或内容包。",
+      "analysis": "两层背景卡片以固定偏移叠在主卡片后方，形成轻量层级。",
+      "images": [
+        {
+          "alt": "交叠卡片组代码示例截图",
+          "src": "UI设计效果术语手册_示意图/075.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Overlapping Card Stack</title>\n<style>\n*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 50% 20%,#263655,#101727 75%);color:#f3f6ff;font:16px/1.5 \"Segoe UI\",sans-serif}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}\n.overlap{position:relative;width:400px;height:235px}.overlap div,.overlap article{position:absolute;inset:0;border-radius:18px;border:1px solid #9db8ec55}.overlap div:first-child{transform:translate(24px,-20px);background:#3a4675}.overlap div:nth-child(2){transform:translate(12px,-10px);background:#455886}.overlap article{padding:35px;background:#293b61}.overlap small{color:#b6caf8;letter-spacing:.17em}.overlap p{color:#c8d3e6}\n</style>\n</head>\n<body>\n<div class=\"overlap\"><div></div><div></div><article><small>COLLECTION</small><h2>Design systems</h2><p>12 curated resources</p></article></div>\n</body>\n</html>"
+        }
+      ],
+      "technology": "绝对定位 + 层级",
+      "usage": "收藏夹、项目组预览",
+      "caution": "重叠区域不应遮挡必要操作。"
+    },
+    {
+      "id": "effect-076",
+      "number": 76,
+      "name": "原生折叠详情卡片",
+      "english": "Native Details Disclosure",
+      "categoryId": "category-2",
+      "description": "使用浏览器原生详情元素展示可展开的补充内容。",
+      "analysis": "原生 details 提供鼠标与键盘切换；截图展示一个展开状态。",
+      "images": [
+        {
+          "alt": "原生折叠详情卡片代码示例截图",
+          "src": "UI设计效果术语手册_示意图/076.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Native Details Disclosure</title>\n<style>\n*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 50% 20%,#263655,#101727 75%);color:#f3f6ff;font:16px/1.5 \"Segoe UI\",sans-serif}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}\n.faq{width:500px;display:grid;gap:10px}.faq details{background:#263654;border:1px solid #8099c64d;border-radius:12px;padding:17px 20px}.faq summary{cursor:pointer;font-weight:600}.faq p{color:#c4d2e8;line-height:1.7;margin-bottom:0}\n</style>\n</head>\n<body>\n<div class=\"faq\"><details open><summary>How does this work?</summary><p>Open the panel to reveal additional information without leaving the page.</p></details><details><summary>Can I customize it?</summary><p>Yes. Adapt the colors and spacing to your design system.</p></details></div>\n</body>\n</html>"
+        }
+      ],
+      "technology": "details / summary",
+      "usage": "设置说明、常见问题",
+      "caution": "确保摘要文字可识别，且不要隐藏关键内容。"
+    },
+    {
+      "id": "effect-077",
+      "number": 77,
+      "name": "垂直时间轴",
+      "english": "Vertical Timeline",
+      "categoryId": "category-2",
+      "description": "沿垂直轨道排列事件节点，突出时间顺序与状态。",
+      "analysis": "左侧边框充当轨道，伪元素节点与每一项对齐。",
+      "images": [
+        {
+          "alt": "垂直时间轴代码示例截图",
+          "src": "UI设计效果术语手册_示意图/077.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Vertical Timeline</title>\n<style>\n*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 50% 20%,#263655,#101727 75%);color:#f3f6ff;font:16px/1.5 \"Segoe UI\",sans-serif}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}\n.timeline{list-style:none;border-left:2px solid #5b6d9d;padding:0 0 0 28px;margin:0}.timeline li{position:relative;padding:0 0 26px}.timeline li:last-child{padding-bottom:0}.timeline li:before{content:\"\";position:absolute;width:12px;height:12px;border-radius:50%;background:#a9c2ff;left:-35px;top:6px;box-shadow:0 0 0 5px #a4bbff28}.timeline small{display:block;margin-top:4px;color:#b4c4e0}\n</style>\n</head>\n<body>\n<ol class=\"timeline\"><li><b>Project created</b><small>Today · 09:30</small></li><li><b>Design reviewed</b><small>Yesterday · 16:20</small></li><li><b>First draft shared</b><small>Monday · 10:00</small></li></ol>\n</body>\n</html>"
+        }
+      ],
+      "technology": "边框轨道 + 节点伪元素",
+      "usage": "活动记录、任务历史",
+      "caution": "节点状态需要可读文字，不能只靠颜色。"
+    },
+    {
+      "id": "effect-078",
+      "number": 78,
+      "name": "侧边导航活动指示条",
+      "english": "Active Navigation Rail",
+      "categoryId": "category-4",
+      "description": "在当前导航项侧边放置清晰的短线指示，配合背景区分当前页面。",
+      "analysis": "当前链接通过 aria-current 同时提供语义状态、背景和侧边指示线。",
+      "images": [
+        {
+          "alt": "侧边导航活动指示条代码示例截图",
+          "src": "UI设计效果术语手册_示意图/078.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Active Navigation Rail</title>\n<style>\n*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 50% 20%,#263655,#101727 75%);color:#f3f6ff;font:16px/1.5 \"Segoe UI\",sans-serif}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}\n.rail{width:270px;padding:16px;background:#1a2742;border-radius:16px}.rail a{display:block;margin:4px 0;padding:12px 18px;border-left:3px solid transparent;color:#c2cde1;text-decoration:none}.rail a[aria-current=page]{border-left-color:#a6c4ff;background:#9fbaff20;color:white;border-radius:4px 8px 8px 4px}.rail a:focus-visible{outline:2px solid #d1dfff}\n</style>\n</head>\n<body>\n<nav class=\"rail\" aria-label=\"Workspace\"><a href=\"#overview\">Overview</a><a href=\"#projects\" aria-current=\"page\">Projects</a><a href=\"#team\">Team</a><a href=\"#settings\">Settings</a></nav>\n</body>\n</html>"
+        }
+      ],
+      "technology": "aria-current + 边框",
+      "usage": "应用侧栏、设置导航",
+      "caution": "始终使用真实链接及 aria-current 标记当前位置。"
+    },
+    {
+      "id": "effect-079",
+      "number": 79,
+      "name": "图标文字侧栏菜单",
+      "english": "Icon Label Navigation",
+      "categoryId": "category-4",
+      "description": "以图标和文字并置的方式组织高频导航入口。",
+      "analysis": "图标、文字与未读数保持固定对齐，当前项使用柔和背景。",
+      "images": [
+        {
+          "alt": "图标文字侧栏菜单代码示例截图",
+          "src": "UI设计效果术语手册_示意图/079.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Icon Label Navigation</title>\n<style>\n*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 50% 20%,#263655,#101727 75%);color:#f3f6ff;font:16px/1.5 \"Segoe UI\",sans-serif}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}\n.icon-nav{width:270px;padding:14px;background:#1a2742;border-radius:16px}.icon-nav a{display:flex;align-items:center;gap:14px;padding:12px;color:#cad5eb;text-decoration:none;border-radius:8px}.icon-nav a[aria-current=page]{background:#9fbaff24;color:#fff}.icon-nav a span{width:24px;text-align:center;font-size:20px;color:#b4caff}.icon-nav b{margin-left:auto;font-size:11px;background:#6c83b5;padding:1px 7px;border-radius:9px}\n</style>\n</head>\n<body>\n<nav class=\"icon-nav\" aria-label=\"Main\"><a href=\"#home\"><span aria-hidden=\"true\">⌂</span>Home</a><a href=\"#library\" aria-current=\"page\"><span aria-hidden=\"true\">▦</span>Library</a><a href=\"#inbox\"><span aria-hidden=\"true\">✉</span>Inbox <b>3</b></a></nav>\n</body>\n</html>"
+        }
+      ],
+      "technology": "flex 布局 + 语义化导航",
+      "usage": "工作台、控制台",
+      "caution": "图标不能替代可读标签。"
+    },
+    {
+      "id": "effect-080",
+      "number": 80,
+      "name": "原生下拉菜单",
+      "english": "Native Disclosure Menu",
+      "categoryId": "category-4",
+      "description": "使用原生 details 展开一组上下文操作，不依赖脚本。",
+      "analysis": "原生折叠元素控制链接列表显示；截图展示展开状态。",
+      "images": [
+        {
+          "alt": "原生下拉菜单代码示例截图",
+          "src": "UI设计效果术语手册_示意图/080.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Native Disclosure Menu</title>\n<style>\n*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 50% 20%,#263655,#101727 75%);color:#f3f6ff;font:16px/1.5 \"Segoe UI\",sans-serif}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}\n.menu-wrap{width:290px}.menu-wrap details{position:relative}.menu-wrap summary{cursor:pointer;padding:14px 18px;background:#33466d;border-radius:10px;font-weight:600}.menu-wrap details div{margin-top:7px;padding:7px;background:#26344f;border:1px solid #8da7d955;border-radius:10px;box-shadow:0 12px 25px #0005}.menu-wrap a{display:block;padding:9px 12px;color:#d9e3f7;text-decoration:none;border-radius:6px}.menu-wrap a:hover,.menu-wrap a:focus-visible{background:#8aa6df33}\n</style>\n</head>\n<body>\n<div class=\"menu-wrap\"><details open><summary>Account options</summary><div><a href=\"#profile\">Profile</a><a href=\"#preferences\">Preferences</a><a href=\"#help\">Help center</a></div></details></div>\n</body>\n</html>"
+        }
+      ],
+      "technology": "details / summary + 链接",
+      "usage": "个人菜单、简单操作列表",
+      "caution": "复杂菜单应依据交互模式补齐焦点管理。"
+    },
+    {
+      "id": "effect-081",
+      "number": 81,
+      "name": "垂直树形导航",
+      "english": "Nested Disclosure Navigation",
+      "categoryId": "category-4",
+      "description": "通过分组折叠展示层级路径，减少长期占据的侧栏空间。",
+      "analysis": "每个分组使用独立原生折叠控件，子链接沿竖线缩进。",
+      "images": [
+        {
+          "alt": "垂直树形导航代码示例截图",
+          "src": "UI设计效果术语手册_示意图/081.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Nested Disclosure Navigation</title>\n<style>\n*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 50% 20%,#263655,#101727 75%);color:#f3f6ff;font:16px/1.5 \"Segoe UI\",sans-serif}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}\n.tree{width:300px;padding:20px;background:#202e4a;border-radius:15px}.tree summary{cursor:pointer;padding:8px;color:#e3eaff}.tree a{display:block;margin-left:20px;padding:7px 12px;color:#b8c8e3;text-decoration:none;border-left:1px solid #7e94be}\n</style>\n</head>\n<body>\n<nav class=\"tree\" aria-label=\"Documentation\"><details open><summary>Getting started</summary><a href=\"#intro\">Introduction</a><a href=\"#setup\">Setup</a></details><details><summary>Components</summary><a href=\"#buttons\">Buttons</a><a href=\"#cards\">Cards</a></details><details><summary>Guides</summary><a href=\"#design\">Design</a></details></nav>\n</body>\n</html>"
+        }
+      ],
+      "technology": "嵌套 details + 链接",
+      "usage": "文档目录、项目文件",
+      "caution": "真实文件树若使用树形角色，还需实现相应键盘模型。"
+    },
+    {
+      "id": "effect-082",
+      "number": 82,
+      "name": "当前页导航标签",
+      "english": "Current Page Tabs",
+      "categoryId": "category-4",
+      "description": "通过底部指示线和文字颜色标明当前页面或视图。",
+      "analysis": "语义化链接通过 aria-current 标记当前页，底边线提供非颜色形状提示。",
+      "images": [
+        {
+          "alt": "当前页导航标签代码示例截图",
+          "src": "UI设计效果术语手册_示意图/082.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Current Page Tabs</title>\n<style>\n*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 50% 20%,#263655,#101727 75%);color:#f3f6ff;font:16px/1.5 \"Segoe UI\",sans-serif}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}\n.tabs{display:flex;gap:30px;width:500px;border-bottom:1px solid #7183a854}.tabs a{padding:13px 2px;color:#bdcbe2;text-decoration:none;border-bottom:3px solid transparent}.tabs a[aria-current=page]{color:#fff;border-bottom-color:#b4c9ff}.tabs a:focus-visible{outline:2px solid #d1dfff}\n</style>\n</head>\n<body>\n<nav class=\"tabs\" aria-label=\"Settings\"><a href=\"#general\">General</a><a href=\"#members\" aria-current=\"page\">Members</a><a href=\"#billing\">Billing</a></nav>\n</body>\n</html>"
+        }
+      ],
+      "technology": "aria-current + 底边框",
+      "usage": "内容分类、设置页",
+      "caution": "此示例是页面导航，不冒充需要额外键盘行为的 ARIA tab。"
+    },
+    {
+      "id": "effect-083",
+      "number": 83,
+      "name": "自定义复选框",
+      "english": "Custom Checkbox",
+      "categoryId": "category-3",
+      "description": "保留原生复选框语义，通过 accent-color 统一控件色彩。",
+      "analysis": "原生复选框采用自定义强调色并保留选中、聚焦和键盘交互。",
+      "images": [
+        {
+          "alt": "自定义复选框代码示例截图",
+          "src": "UI设计效果术语手册_示意图/083.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Custom Checkbox</title>\n<style>\n*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 50% 20%,#263655,#101727 75%);color:#f3f6ff;font:16px/1.5 \"Segoe UI\",sans-serif}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}\n.checks{width:360px;padding:25px;border:1px solid #7289b5;border-radius:15px;background:#263652}.checks legend{padding:0 8px;font-weight:700}.checks label{display:flex;align-items:center;gap:12px;padding:10px}.checks input{width:18px;height:18px;accent-color:#91adff}\n</style>\n</head>\n<body>\n<fieldset class=\"checks\"><legend>Notifications</legend><label><input type=\"checkbox\" checked> Product updates</label><label><input type=\"checkbox\"> Weekly digest</label><label><input type=\"checkbox\" checked> Security alerts</label></fieldset>\n</body>\n</html>"
+        }
+      ],
+      "technology": "input checkbox + accent-color",
+      "usage": "筛选项、偏好设置",
+      "caution": "保留原生键盘操作和清晰可见的聚焦状态。"
+    },
+    {
+      "id": "effect-084",
+      "number": 84,
+      "name": "单选卡片组",
+      "english": "Radio Selection Cards",
+      "categoryId": "category-3",
+      "description": "将单选项放入独立卡片，用边框和勾选控件明确当前选择。",
+      "analysis": "选中项由原生单选控件和加粗边框共同表示。",
+      "images": [
+        {
+          "alt": "单选卡片组代码示例截图",
+          "src": "UI设计效果术语手册_示意图/084.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Radio Selection Cards</title>\n<style>\n*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 50% 20%,#263655,#101727 75%);color:#f3f6ff;font:16px/1.5 \"Segoe UI\",sans-serif}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}\n.radio-cards{display:flex;gap:12px;border:0;padding:0}.radio-cards legend{margin-bottom:14px;font-weight:700}.radio-cards label{position:relative}.radio-cards input{position:absolute;top:16px;right:15px;accent-color:#8baaff}.radio-cards span{display:block;width:190px;padding:20px;border:1px solid #687c9e;border-radius:12px;background:#253550}.radio-cards input:checked+span{border:2px solid #abc4ff;background:#33486f}.radio-cards small{display:block;color:#cad7ec;margin-top:8px}\n</style>\n</head>\n<body>\n<fieldset class=\"radio-cards\"><legend>Choose a plan</legend><label><input type=\"radio\" name=\"plan\" checked><span><b>Personal</b><small>For individual projects</small></span></label><label><input type=\"radio\" name=\"plan\"><span><b>Team</b><small>For growing teams</small></span></label></fieldset>\n</body>\n</html>"
+        }
+      ],
+      "technology": "radio + :checked + 相邻选择器",
+      "usage": "套餐选择、偏好设置",
+      "caution": "同组单选按钮须共用 name，不能只靠背景色区分。"
+    },
+    {
+      "id": "effect-085",
+      "number": 85,
+      "name": "表单字段验证提示",
+      "english": "Inline Form Validation",
+      "categoryId": "category-3",
+      "description": "将明确的错误说明放在相关输入字段旁边，帮助用户修正输入。",
+      "analysis": "错误边框与文字提示同时存在，辅助技术可通过 aria-describedby 获取说明。",
+      "images": [
+        {
+          "alt": "表单字段验证提示代码示例截图",
+          "src": "UI设计效果术语手册_示意图/085.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Inline Form Validation</title>\n<style>\n*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 50% 20%,#263655,#101727 75%);color:#f3f6ff;font:16px/1.5 \"Segoe UI\",sans-serif}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}\n.field{width:370px}.field label{display:block;font-weight:600;margin-bottom:8px}.field input{width:100%;padding:13px;border:2px solid #ff9a9a;border-radius:9px;background:#1d2941;color:white;font:inherit}.field p{font-size:13px;color:#ffc1c1;margin-top:8px}\n</style>\n</head>\n<body>\n<div class=\"field\"><label for=\"email\">Email address</label><input id=\"email\" type=\"email\" value=\"hello@\" aria-invalid=\"true\" aria-describedby=\"email-error\"><p id=\"email-error\">Please enter a complete email address.</p></div>\n</body>\n</html>"
+        }
+      ],
+      "technology": "aria-invalid + aria-describedby",
+      "usage": "登录、资料编辑",
+      "caution": "错误文案应说明如何修正，且不能只依赖红色。"
+    },
+    {
+      "id": "effect-086",
+      "number": 86,
+      "name": "密码强度指示",
+      "english": "Password Strength Indicator",
+      "categoryId": "category-3",
+      "description": "以分段条和文字描述展示密码强度状态。",
+      "analysis": "四段颜色轨道与文字同时表达静态示例状态；不包含实际密码评分逻辑。",
+      "images": [
+        {
+          "alt": "密码强度指示代码示例截图",
+          "src": "UI设计效果术语手册_示意图/086.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Password Strength Indicator</title>\n<style>\n*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 50% 20%,#263655,#101727 75%);color:#f3f6ff;font:16px/1.5 \"Segoe UI\",sans-serif}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}\n.strength{width:380px}.strength label{display:block;margin-bottom:8px}.strength input{width:100%;padding:13px;background:#202c45;border:1px solid #7c90b9;border-radius:9px;color:white}.segments{display:flex;gap:5px;margin-top:12px}.segments i{height:5px;flex:1;background:#7ccbb5;border-radius:5px}.strength p{font-size:12px;color:#afe3d4}\n</style>\n</head>\n<body>\n<div class=\"strength\"><label for=\"password-demo\">Password</label><input id=\"password-demo\" type=\"password\" value=\"example-password\" readonly><div class=\"segments\" aria-hidden=\"true\"><i></i><i></i><i></i><i></i></div><p>Strong · Example status</p></div>\n</body>\n</html>"
+        }
+      ],
+      "technology": "分段轨道 + 可读状态",
+      "usage": "注册、修改密码",
+      "caution": "强度判断需在实际业务中实现，不应仅凭条形颜色判断。"
+    },
+    {
+      "id": "effect-087",
+      "number": 87,
+      "name": "原生范围滑块",
+      "english": "Native Range Slider",
+      "categoryId": "category-3",
+      "description": "通过可拖动的轨道选择一个范围内的数值。",
+      "analysis": "原生滑块提供鼠标与键盘交互，输入时同步更新关联的 output。",
+      "images": [
+        {
+          "alt": "原生范围滑块代码示例截图",
+          "src": "UI设计效果术语手册_示意图/087.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Native Range Slider</title>\n<style>\n*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 50% 20%,#263655,#101727 75%);color:#f3f6ff;font:16px/1.5 \"Segoe UI\",sans-serif}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}\n.range-demo{width:400px;padding:28px;background:#263651;border-radius:15px}.range-demo div{display:flex;justify-content:space-between;margin-bottom:18px}.range-demo output{color:#b8cbff}.range-demo input{width:100%;accent-color:#a1bbff}\n</style>\n</head>\n<body>\n<div class=\"range-demo\"><div><label for=\"volume\">Volume</label><output for=\"volume\" id=\"volume-value\">65%</output></div><input id=\"volume\" type=\"range\" min=\"0\" max=\"100\" value=\"65\" oninput=\"document.getElementById(&quot;volume-value&quot;).value=this.value+&quot;%&quot;\"></div>\n</body>\n</html>"
+        }
+      ],
+      "technology": "input type=range + accent-color",
+      "usage": "音量、缩放、亮度",
+      "caution": "提供标签与当前数值；真实应用应同步更新数值。"
+    },
+    {
+      "id": "effect-088",
+      "number": 88,
+      "name": "文件选择上传区",
+      "english": "File Upload Picker",
+      "categoryId": "category-3",
+      "description": "将文件选择控件放入虚线边框区域，强调上传入口。",
+      "analysis": "可见标签关联原生文件控件，保留文件选择器和键盘访问。",
+      "images": [
+        {
+          "alt": "文件选择上传区代码示例截图",
+          "src": "UI设计效果术语手册_示意图/088.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>File Upload Picker</title>\n<style>\n*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 50% 20%,#263655,#101727 75%);color:#f3f6ff;font:16px/1.5 \"Segoe UI\",sans-serif}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}\n.upload{width:400px;padding:30px;border:2px dashed #829bd1;border-radius:16px;background:#24334f;text-align:center}.upload label{display:grid;justify-items:center;gap:8px;cursor:pointer}.upload label span{font-size:28px;color:#b7cdff}.upload small{color:#bdcce6}.upload input{max-width:100%;margin-top:18px;color:#d8e4f8}\n</style>\n</head>\n<body>\n<div class=\"upload\"><label for=\"upload\"><span aria-hidden=\"true\">↑</span><strong>Choose a file</strong><small>PNG, JPG or PDF</small></label><input id=\"upload\" type=\"file\" accept=\".png,.jpg,.jpeg,.pdf\"></div>\n</body>\n</html>"
+        }
+      ],
+      "technology": "label + input type=file",
+      "usage": "文件附件、素材导入",
+      "caution": "示例仅提供文件选择，不实现拖放和上传请求。"
+    },
+    {
+      "id": "effect-089",
+      "number": 89,
+      "name": "信息提示横幅",
+      "english": "Inline Information Banner",
+      "categoryId": "category-6",
+      "description": "在内容区域内显示状态信息，避免打断用户当前操作。",
+      "analysis": "图标、标题和说明并排呈现，边框和背景提供信息层级。",
+      "images": [
+        {
+          "alt": "信息提示横幅代码示例截图",
+          "src": "UI设计效果术语手册_示意图/089.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Inline Information Banner</title>\n<style>\n*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 50% 20%,#263655,#101727 75%);color:#f3f6ff;font:16px/1.5 \"Segoe UI\",sans-serif}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}\n.banner{width:500px;display:flex;gap:14px;padding:20px;border:1px solid #819bd1;border-radius:12px;background:#2c4168}.banner span{font-size:22px;color:#b5ceff}.banner p{margin:5px 0 0;color:#d1dcf0}\n</style>\n</head>\n<body>\n<div class=\"banner\"><span aria-hidden=\"true\">ⓘ</span><div><strong>Workspace updated</strong><p>Your settings have been saved and are ready to use.</p></div></div>\n</body>\n</html>"
+        }
+      ],
+      "technology": "语义化提示 + flex 布局",
+      "usage": "服务通知、操作说明",
+      "caution": "静态信息不应无故使用 assertive 提醒。"
+    },
+    {
+      "id": "effect-090",
+      "number": 90,
+      "name": "弹跳省略号加载",
+      "english": "Bouncing Dots Loader",
+      "categoryId": "category-6",
+      "description": "三个圆点依次上下移动，表示短暂等待中的活动状态。",
+      "analysis": "三个圆点通过错峰延迟形成节奏，状态文本为辅助技术提供信息。",
+      "images": [
+        {
+          "alt": "弹跳省略号加载代码示例截图",
+          "src": "UI设计效果术语手册_示意图/090.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Bouncing Dots Loader</title>\n<style>\n*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 50% 20%,#263655,#101727 75%);color:#f3f6ff;font:16px/1.5 \"Segoe UI\",sans-serif}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}\n.loading{text-align:center}.loading div{display:flex;justify-content:center;gap:10px}.loading i{width:15px;height:15px;border-radius:50%;background:#b4c8ff;animation:bounce 1s ease-in-out infinite}.loading i:nth-child(2){animation-delay:.15s}.loading i:nth-child(3){animation-delay:.3s}.loading span{display:block;color:#cedaf2;margin-top:20px}@keyframes bounce{50%{transform:translateY(-13px)}}\n</style>\n</head>\n<body>\n<div class=\"loading\" role=\"status\"><div aria-hidden=\"true\"><i></i><i></i><i></i></div><span>Loading…</span></div>\n</body>\n</html>"
+        }
+      ],
+      "technology": "animation-delay + transform",
+      "usage": "消息发送、短时加载",
+      "caution": "提供状态文本并支持 prefers-reduced-motion。"
+    },
+    {
+      "id": "effect-091",
+      "number": 91,
+      "name": "脉冲占位卡片",
+      "english": "Pulsing Skeleton Placeholder",
+      "categoryId": "category-6",
+      "description": "以柔和透明度变化提示内容正在加载，不使用扫光条。",
+      "analysis": "占位块以透明度整体变化显示加载状态，布局预留内容空间。",
+      "images": [
+        {
+          "alt": "脉冲占位卡片代码示例截图",
+          "src": "UI设计效果术语手册_示意图/091.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Pulsing Skeleton Placeholder</title>\n<style>\n*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 50% 20%,#263655,#101727 75%);color:#f3f6ff;font:16px/1.5 \"Segoe UI\",sans-serif}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}\n.skeleton{width:400px;padding:22px;background:#202e49;border-radius:16px;animation:pulse 1.8s ease-in-out infinite}.skeleton div,.skeleton i{display:block;background:#7a8bac66;border-radius:7px}.skeleton div{height:120px}.skeleton i{height:12px;margin-top:15px}.skeleton i:nth-last-child(1){width:60%}@keyframes pulse{50%{opacity:.55}}\n</style>\n</head>\n<body>\n<div class=\"skeleton\" role=\"status\"><span class=\"sr-only\">Loading content</span><div></div><i></i><i></i><i></i></div>\n</body>\n</html>"
+        }
+      ],
+      "technology": "opacity 关键帧",
+      "usage": "内容卡片、文章列表",
+      "caution": "真实加载完成后移除占位，并尊重减少动态效果设置。"
+    },
+    {
+      "id": "effect-092",
+      "number": 92,
+      "name": "确定进度条",
+      "english": "Determinate Progress Bar",
+      "categoryId": "category-6",
+      "description": "以填充长度和百分比共同表示已完成的任务比例。",
+      "analysis": "原生 progress 元素提供可访问的数值语义，文字显示具体任务数量。",
+      "images": [
+        {
+          "alt": "确定进度条代码示例截图",
+          "src": "UI设计效果术语手册_示意图/092.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Determinate Progress Bar</title>\n<style>\n*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 50% 20%,#263655,#101727 75%);color:#f3f6ff;font:16px/1.5 \"Segoe UI\",sans-serif}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}\n.progress-demo{width:420px;padding:26px;background:#24334f;border-radius:15px}.progress-demo div{display:flex;justify-content:space-between}.progress-demo progress{width:100%;height:14px;margin:16px 0 8px;accent-color:#a6bfff}.progress-demo small{color:#c1cee4}\n</style>\n</head>\n<body>\n<div class=\"progress-demo\"><div><label for=\"progress\">Importing files</label><span>68%</span></div><progress id=\"progress\" max=\"100\" value=\"68\">68%</progress><small>17 of 25 files processed</small></div>\n</body>\n</html>"
+        }
+      ],
+      "technology": "原生 progress 元素",
+      "usage": "文件处理、步骤进度",
+      "caution": "进度必须反映真实任务，不能编造百分比。"
+    },
+    {
+      "id": "effect-093",
+      "number": 93,
+      "name": "分段进度轨道",
+      "english": "Segmented Progress Track",
+      "categoryId": "category-6",
+      "description": "将进度分为等宽片段，展示离散里程碑的完成情况。",
+      "analysis": "五段轨道中前三段高亮，旁边文字准确给出已完成数量。",
+      "images": [
+        {
+          "alt": "分段进度轨道代码示例截图",
+          "src": "UI设计效果术语手册_示意图/093.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Segmented Progress Track</title>\n<style>\n*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 50% 20%,#263655,#101727 75%);color:#f3f6ff;font:16px/1.5 \"Segoe UI\",sans-serif}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}\n.seg-progress{width:440px;padding:25px;background:#24334f;border-radius:15px}.seg-progress>div:first-child{display:flex;justify-content:space-between}.seg-progress span{color:#c8d5eb;font-size:12px}.segments{display:flex;gap:8px;margin-top:20px}.segments i{flex:1;height:12px;border-radius:8px;background:#53617c}.segments i:nth-child(-n+3){background:#a8c0ff}\n</style>\n</head>\n<body>\n<div class=\"seg-progress\"><div><b>Course progress</b><span>3 of 5 complete</span></div><div class=\"segments\" aria-hidden=\"true\"><i></i><i></i><i></i><i></i><i></i></div></div>\n</body>\n</html>"
+        }
+      ],
+      "technology": "flex 片段 + 文本状态",
+      "usage": "学习进度、分阶段流程",
+      "caution": "提供可读的完成数量，不只依靠颜色。"
+    },
+    {
+      "id": "effect-094",
+      "number": 94,
+      "name": "迷你柱状图",
+      "english": "Compact Bar Chart",
+      "categoryId": "category-6",
+      "description": "使用高度不同的柱体在卡片中表达一组数值。",
+      "analysis": "柱高相对轨道高度映射数值，图表容器同时提供文本摘要。",
+      "images": [
+        {
+          "alt": "迷你柱状图代码示例截图",
+          "src": "UI设计效果术语手册_示意图/094.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Compact Bar Chart</title>\n<style>\n*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 50% 20%,#263655,#101727 75%);color:#f3f6ff;font:16px/1.5 \"Segoe UI\",sans-serif}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}\n.bars{width:400px;margin:0;padding:25px;background:#24334f;border-radius:15px}.bars figcaption{font-weight:600}.bars div{display:flex;align-items:end;gap:22px;height:140px;padding-top:20px}.bars i{flex:1;background:linear-gradient(#b3c9ff,#6f8fe0);border-radius:6px 6px 0 0}.bars small{display:block;margin-top:9px;color:#c6d3e8}\n</style>\n</head>\n<body>\n<figure class=\"bars\"><figcaption>Weekly activity</figcaption><div aria-label=\"Monday 35, Tuesday 60, Wednesday 45, Thursday 85, Friday 70\"><i style=\"height:35%\"></i><i style=\"height:60%\"></i><i style=\"height:45%\"></i><i style=\"height:85%\"></i><i style=\"height:70%\"></i></div><small>Mon &nbsp;&nbsp;&nbsp; Tue &nbsp;&nbsp;&nbsp; Wed &nbsp;&nbsp;&nbsp; Thu &nbsp;&nbsp;&nbsp; Fri</small></figure>\n</body>\n</html>"
+        }
+      ],
+      "technology": "flex 对齐 + 百分比高度",
+      "usage": "仪表盘、趋势摘要",
+      "caution": "颜色之外提供数据文本和图表说明。"
+    },
+    {
+      "id": "effect-095",
+      "number": 95,
+      "name": "堆叠占比条",
+      "english": "Stacked Distribution Bar",
+      "categoryId": "category-6",
+      "description": "在一条轨道中按比例排列多个组成部分，以展示整体构成。",
+      "analysis": "三个色段分别占 50%、30% 和 20%，文字图例提供同样的信息。",
+      "images": [
+        {
+          "alt": "堆叠占比条代码示例截图",
+          "src": "UI设计效果术语手册_示意图/095.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Stacked Distribution Bar</title>\n<style>\n*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 50% 20%,#263655,#101727 75%);color:#f3f6ff;font:16px/1.5 \"Segoe UI\",sans-serif}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}\n.distribution{width:450px;padding:28px;background:#24334f;border-radius:15px}.track{display:flex;height:18px;overflow:hidden;border-radius:12px;margin-top:20px}.track i:nth-child(1){width:50%;background:#a7c0ff}.track i:nth-child(2){width:30%;background:#b9a2e8}.track i:nth-child(3){width:20%;background:#7dc3b6}.distribution p{font-size:12px;color:#d1ddf0}\n</style>\n</head>\n<body>\n<div class=\"distribution\"><b>Storage breakdown</b><div class=\"track\" aria-hidden=\"true\"><i></i><i></i><i></i></div><p>Documents 50% · Media 30% · Other 20%</p></div>\n</body>\n</html>"
+        }
+      ],
+      "technology": "flex 比例分配",
+      "usage": "预算、存储空间",
+      "caution": "图例必须带数值，比例需与数据一致。"
+    },
+    {
+      "id": "effect-096",
+      "number": 96,
+      "name": "头像重叠群组",
+      "english": "Avatar Stack",
+      "categoryId": "category-7",
+      "description": "将成员头像轻微重叠，紧凑表示参与者集合及剩余人数。",
+      "analysis": "负外边距形成叠放，边框保持轮廓分离；容器标签提供成员说明。",
+      "images": [
+        {
+          "alt": "头像重叠群组代码示例截图",
+          "src": "UI设计效果术语手册_示意图/096.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Avatar Stack</title>\n<style>\n*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 50% 20%,#263655,#101727 75%);color:#f3f6ff;font:16px/1.5 \"Segoe UI\",sans-serif}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}\n.avatars{display:flex;padding-left:14px}.avatars span{display:grid;place-items:center;width:60px;height:60px;margin-left:-14px;border:3px solid #111b30;border-radius:50%;background:#718cce;color:white;font-weight:700}.avatars span:nth-child(2){background:#aa83b8}.avatars span:nth-child(3){background:#6ca79e}.avatars span:last-child{background:#344768;font-size:14px}\n</style>\n</head>\n<body>\n<div class=\"avatars\" aria-label=\"Members: Anna, Bo, Chen, and 4 more\"><span>A</span><span>B</span><span>C</span><span>+4</span></div>\n</body>\n</html>"
+        }
+      ],
+      "technology": "负间距 + 边框",
+      "usage": "协作项目、群组信息",
+      "caution": "头像需要对应名字或提供成员列表入口。"
+    },
+    {
+      "id": "effect-097",
+      "number": 97,
+      "name": "视频封面播放按钮",
+      "english": "Video Poster Play Button",
+      "categoryId": "category-7",
+      "description": "在视频封面中央叠加高对比度播放按钮，明确媒体入口。",
+      "analysis": "居中的圆形按钮与底部标签叠加在渐变封面上，按钮仅作样式演示。",
+      "images": [
+        {
+          "alt": "视频封面播放按钮代码示例截图",
+          "src": "UI设计效果术语手册_示意图/097.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Video Poster Play Button</title>\n<style>\n*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 50% 20%,#263655,#101727 75%);color:#f3f6ff;font:16px/1.5 \"Segoe UI\",sans-serif}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}\n.video-poster{position:relative;width:480px;aspect-ratio:16/9;display:grid;place-items:center;border-radius:18px;background:linear-gradient(145deg,#8c92db,#344b7a 50%,#19233f)}.video-poster button{width:68px;height:68px;border:1px solid #ffffff99;border-radius:50%;background:#121c34aa;color:white;font-size:23px}.video-poster span{position:absolute;bottom:18px;left:20px;font-size:11px;letter-spacing:.14em}\n</style>\n</head>\n<body>\n<div class=\"video-poster\"><button type=\"button\" aria-label=\"Play video preview\">▶</button><span>PRODUCT TOUR · 02:15</span></div>\n</body>\n</html>"
+        }
+      ],
+      "technology": "aspect-ratio + 居中按钮",
+      "usage": "课程封面、产品演示",
+      "caution": "示例仅展示外观，实际播放需关联视频控件及可访问名称。"
+    },
+    {
+      "id": "effect-098",
+      "number": 98,
+      "name": "图片拼贴画廊",
+      "english": "Photo Collage Grid",
+      "categoryId": "category-7",
+      "description": "使用不同跨度的网格组合多张图，形成封面与辅助画面布局。",
+      "analysis": "左侧主块跨两行，右侧小块平分空间，模拟拼贴构图。",
+      "images": [
+        {
+          "alt": "图片拼贴画廊代码示例截图",
+          "src": "UI设计效果术语手册_示意图/098.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Photo Collage Grid</title>\n<style>\n*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 50% 20%,#263655,#101727 75%);color:#f3f6ff;font:16px/1.5 \"Segoe UI\",sans-serif}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}\n.collage{width:520px;height:280px;display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr;gap:10px}.collage div{border-radius:12px;background:linear-gradient(150deg,#dfb7a0,#748ec1 55%,#354e79)}.collage div:first-child{grid-row:span 2}.collage div:nth-child(2){background:linear-gradient(130deg,#9ec6c1,#547c8b)}.collage div:nth-child(3){background:linear-gradient(120deg,#ddc896,#bc8987)}\n</style>\n</head>\n<body>\n<div class=\"collage\" role=\"img\" aria-label=\"Abstract landscape collage\"><div></div><div></div><div></div></div>\n</body>\n</html>"
+        }
+      ],
+      "technology": "CSS Grid + grid-row",
+      "usage": "旅行相册、商品详情",
+      "caution": "实际图片应提供有意义的替代文本。"
+    },
+    {
+      "id": "effect-099",
+      "number": 99,
+      "name": "渐变分隔标题",
+      "english": "Gradient Section Divider",
+      "categoryId": "category-5",
+      "description": "在章节标题两侧铺设渐隐线条，增强分区节奏。",
+      "analysis": "两侧线条向外渐隐，标题保留为语义化标题元素。",
+      "images": [
+        {
+          "alt": "渐变分隔标题代码示例截图",
+          "src": "UI设计效果术语手册_示意图/099.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Gradient Section Divider</title>\n<style>\n*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 50% 20%,#263655,#101727 75%);color:#f3f6ff;font:16px/1.5 \"Segoe UI\",sans-serif}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}\n.divider-title{display:flex;align-items:center;gap:20px;width:550px}.divider-title span{flex:1;height:1px;background:linear-gradient(90deg,transparent,#a8beeb)}.divider-title span:last-child{transform:rotate(180deg)}.divider-title h2{font-size:18px;white-space:nowrap}\n</style>\n</head>\n<body>\n<div class=\"divider-title\"><span></span><h2>Featured stories</h2><span></span></div>\n</body>\n</html>"
+        }
+      ],
+      "technology": "flex + linear-gradient",
+      "usage": "内容分节、卡片分组",
+      "caution": "标题仍需使用正确的语义层级。"
+    },
+    {
+      "id": "effect-100",
+      "number": 100,
+      "name": "键盘聚焦轮廓",
+      "english": "Visible Keyboard Focus",
+      "categoryId": "category-3",
+      "description": "仅在需要明显键盘指示时展示外部聚焦轮廓，帮助定位当前控件。",
+      "analysis": "键盘聚焦时使用偏移的浅色轮廓，不依赖按钮颜色变化。",
+      "images": [
+        {
+          "alt": "键盘聚焦轮廓代码示例截图",
+          "src": "UI设计效果术语手册_示意图/100.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Visible Keyboard Focus</title>\n<style>\n*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 50% 20%,#263655,#101727 75%);color:#f3f6ff;font:16px/1.5 \"Segoe UI\",sans-serif}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}\n.focus-demo{text-align:center}.focus-demo button{padding:15px 32px;border:0;border-radius:10px;background:#afc5ff;color:#17233c;font-weight:700}.focus-demo button:focus-visible{outline:3px solid #e8efff;outline-offset:5px}.focus-demo p{color:#c6d5ef}\n</style>\n</head>\n<body>\n<div class=\"focus-demo\"><button type=\"button\" autofocus>Continue</button><p>Keyboard focus is clearly visible</p></div>\n</body>\n</html>"
+        }
+      ],
+      "technology": ":focus-visible + outline",
+      "usage": "按钮、链接、表单控件",
+      "caution": "不可移除键盘聚焦指示，颜色应有足够对比度。"
+    },
+    {
+      "id": "effect-101",
+      "number": 101,
+      "name": "横线稿纸背景",
+      "english": "Ruled Paper Background",
+      "categoryId": "category-1",
+      "description": "使用等间距横线和页边红线模拟笔记本稿纸。",
+      "analysis": "一层渐变画页边线，另一层按固定行高重复绘制横线。",
+      "images": [
+        {
+          "alt": "横线稿纸背景代码示例截图",
+          "src": "UI设计效果术语手册_示意图/101.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Ruled Paper Background</title>\n<style>\n* { box-sizing: border-box; }\nbody { margin: 0; min-height: 100vh; display: grid; place-items: center; background: radial-gradient(circle at 50% 20%, #263655, #101727 75%); color: #f3f6ff; font: 16px/1.5 \"Segoe UI\", sans-serif; }\n@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }\n.paper{width:520px;min-height:290px;padding:38px 35px 30px 75px;border-radius:6px;color:#34405b;background:linear-gradient(90deg,transparent 58px,#edaaaa 58px 60px,transparent 60px),repeating-linear-gradient(#fffdf5 0 31px,#cbdaf0 31px 32px);box-shadow:0 12px 30px #0004}.paper h2{margin:0 0 24px}.paper p{line-height:32px;margin:0}\n</style>\n</head>\n<body>\n<article class=\"paper\"><h2>Field notes</h2><p>Ideas become clearer when given room to grow.</p><p>Start with a small observation.</p></article>\n</body>\n</html>"
+        }
+      ],
+      "technology": "repeating-linear-gradient + 线性渐变",
+      "usage": "笔记页面、编辑器空白区",
+      "caution": "文字与底纹应保持足够对比，避免密集条纹干扰阅读。"
+    },
+    {
+      "id": "effect-102",
+      "number": 102,
+      "name": "方格纸网格背景",
+      "english": "Graph Paper Grid",
+      "categoryId": "category-1",
+      "description": "用纵横交错的细线构成坐标纸背景，为画布提供空间参考。",
+      "analysis": "水平和垂直渐变各绘制一组细线，节点浮于网格之上。",
+      "images": [
+        {
+          "alt": "方格纸网格背景代码示例截图",
+          "src": "UI设计效果术语手册_示意图/102.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Graph Paper Grid</title>\n<style>\n* { box-sizing: border-box; }\nbody { margin: 0; min-height: 100vh; display: grid; place-items: center; background: radial-gradient(circle at 50% 20%, #263655, #101727 75%); color: #f3f6ff; font: 16px/1.5 \"Segoe UI\", sans-serif; }\n@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }\n.graph{width:560px;height:300px;position:relative;border-radius:14px;background-color:#172743;background-image:linear-gradient(#a6c1ff22 1px,transparent 1px),linear-gradient(90deg,#a6c1ff22 1px,transparent 1px);background-size:24px 24px}.graph span{position:absolute;top:18px;left:20px;color:#b9c9e6;font-size:12px}.node{position:absolute;top:120px;left:185px;padding:18px 34px;border:1px solid #aac3fb;border-radius:10px;background:#344d77}\n</style>\n</head>\n<body>\n<div class=\"graph\"><span>GRID / 24</span><div class=\"node\">Canvas node</div></div>\n</body>\n</html>"
+        }
+      ],
+      "technology": "两层 linear-gradient",
+      "usage": "绘图画布、工程面板",
+      "caution": "缩放画布时应同步调整网格尺寸并保留元素对齐。"
+    },
+    {
+      "id": "effect-103",
+      "number": 103,
+      "name": "放射光束背景",
+      "english": "Sunburst Rays",
+      "categoryId": "category-1",
+      "description": "从中心向外重复放射色带，营造海报式视觉焦点。",
+      "analysis": "重复锥形渐变构成均匀光束，中央浅色面板保护文字清晰度。",
+      "images": [
+        {
+          "alt": "放射光束背景代码示例截图",
+          "src": "UI设计效果术语手册_示意图/103.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Sunburst Rays</title>\n<style>\n* { box-sizing: border-box; }\nbody { margin: 0; min-height: 100vh; display: grid; place-items: center; background: radial-gradient(circle at 50% 20%, #263655, #101727 75%); color: #f3f6ff; font: 16px/1.5 \"Segoe UI\", sans-serif; }\n@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }\n.sunburst{width:560px;height:300px;border-radius:16px;display:grid;place-items:center;background:repeating-conic-gradient(from 0deg at 50% 50%,#efbb7f 0deg 14deg,#f6d5a5 14deg 28deg)}.sunburst div{padding:24px 40px;text-align:center;border-radius:14px;background:#fcf5e4;color:#744f55}.sunburst small{letter-spacing:.18em}.sunburst h1{margin:10px 0 0}\n</style>\n</head>\n<body>\n<div class=\"sunburst\"><div><small>SPRING EDITION</small><h1>Make it bright.</h1></div></div>\n</body>\n</html>"
+        }
+      ],
+      "technology": "repeating-conic-gradient",
+      "usage": "活动海报、促销背景",
+      "caution": "图案可能过于刺眼，建议控制对比度并确保文字可读。"
+    },
+    {
+      "id": "effect-104",
+      "number": 104,
+      "name": "点划线装饰边框",
+      "english": "Stitched Border Card",
+      "categoryId": "category-1",
+      "description": "用虚线与内缩边距模拟布料缝线边缘。",
+      "analysis": "内缩的虚线轮廓沿卡片边缘形成缝线效果。",
+      "images": [
+        {
+          "alt": "点划线装饰边框代码示例截图",
+          "src": "UI设计效果术语手册_示意图/104.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Stitched Border Card</title>\n<style>\n* { box-sizing: border-box; }\nbody { margin: 0; min-height: 100vh; display: grid; place-items: center; background: radial-gradient(circle at 50% 20%, #263655, #101727 75%); color: #f3f6ff; font: 16px/1.5 \"Segoe UI\", sans-serif; }\n@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }\n.stitch{width:430px;padding:45px;border-radius:18px;background:#5d7180;color:#f6faf8;outline:2px dashed #d2e8de;outline-offset:-12px}.stitch small{letter-spacing:.16em}.stitch p{color:#d8e9e3}\n</style>\n</head>\n<body>\n<article class=\"stitch\"><small>HANDMADE COLLECTION</small><h2>Made with care.</h2><p>Little details make a difference.</p></article>\n</body>\n</html>"
+        }
+      ],
+      "technology": "虚线边框 + outline-offset",
+      "usage": "手工风格卡片、优惠券",
+      "caution": "缝线是装饰，不能承担唯一的状态含义。"
+    },
+    {
+      "id": "effect-105",
+      "number": 105,
+      "name": "扫描线屏幕质感",
+      "english": "Scanline Screen Texture",
+      "categoryId": "category-1",
+      "description": "在画面上叠加细密水平线，模拟显示器扫描线的视觉肌理。",
+      "analysis": "覆盖全屏的透明扫描线不拦截交互，文字使用柔和光晕强化复古氛围。",
+      "images": [
+        {
+          "alt": "扫描线屏幕质感代码示例截图",
+          "src": "UI设计效果术语手册_示意图/105.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Scanline Screen Texture</title>\n<style>\n* { box-sizing: border-box; }\nbody { margin: 0; min-height: 100vh; display: grid; place-items: center; background: radial-gradient(circle at 50% 20%, #263655, #101727 75%); color: #f3f6ff; font: 16px/1.5 \"Segoe UI\", sans-serif; }\n@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }\n.screen{position:relative;width:500px;padding:50px;border-radius:18px;background:#142b31;color:#c1ffdd;overflow:hidden}.screen:after{content:\"\";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(transparent 0 3px,#05180e38 3px 4px)}.screen small{letter-spacing:.18em}.screen h1{font:700 56px monospace;text-shadow:0 0 15px #8cf7ac99}\n</style>\n</head>\n<body>\n<div class=\"screen\"><small>SYSTEM / ONLINE</small><h1>READY_</h1><p>All systems operational</p></div>\n</body>\n</html>"
+        }
+      ],
+      "technology": "repeating-linear-gradient + 伪元素",
+      "usage": "复古面板、游戏界面",
+      "caution": "细线可能产生摩尔纹，应控制透明度并检查不同屏幕。"
+    },
+    {
+      "id": "effect-106",
+      "number": 106,
+      "name": "竖排文字布局",
+      "english": "Vertical Writing Mode",
+      "categoryId": "category-5",
+      "description": "让文字按垂直方向排版，适用于杂志式装饰标题。",
+      "analysis": "标题采用从右向左的竖排文字，正文保持正常方向。",
+      "images": [
+        {
+          "alt": "竖排文字布局代码示例截图",
+          "src": "UI设计效果术语手册_示意图/106.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Vertical Writing Mode</title>\n<style>\n* { box-sizing: border-box; }\nbody { margin: 0; min-height: 100vh; display: grid; place-items: center; background: radial-gradient(circle at 50% 20%, #263655, #101727 75%); color: #f3f6ff; font: 16px/1.5 \"Segoe UI\", sans-serif; }\n@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }\n.vertical{width:470px;height:280px;padding:35px;display:flex;justify-content:space-between;background:#efe7d9;color:#35443f;border-radius:12px}.vertical small{letter-spacing:.2em;color:#72837a}.vertical p{font-family:Georgia,serif;line-height:1.6}.vertical h1{writing-mode:vertical-rl;letter-spacing:.18em;margin:0;font-size:36px}\n</style>\n</head>\n<body>\n<div class=\"vertical\"><div><small>EDITORIAL / 01</small><p>Quiet moments<br>in everyday life.</p></div><h1>静かな時間</h1></div>\n</body>\n</html>"
+        }
+      ],
+      "technology": "writing-mode: vertical-rl",
+      "usage": "专题封面、东方风格排版",
+      "caution": "阅读顺序应与文档顺序一致，并考虑目标语言习惯。"
+    },
+    {
+      "id": "effect-107",
+      "number": 107,
+      "name": "波浪下划线文字",
+      "english": "Wavy Text Underline",
+      "categoryId": "category-5",
+      "description": "以波浪线标注文字，常用于编辑提示或强调链接。",
+      "analysis": "链接使用原生波浪下划线和偏移量，保留链接语义和键盘交互。",
+      "images": [
+        {
+          "alt": "波浪下划线文字代码示例截图",
+          "src": "UI设计效果术语手册_示意图/107.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Wavy Text Underline</title>\n<style>\n* { box-sizing: border-box; }\nbody { margin: 0; min-height: 100vh; display: grid; place-items: center; background: radial-gradient(circle at 50% 20%, #263655, #101727 75%); color: #f3f6ff; font: 16px/1.5 \"Segoe UI\", sans-serif; }\n@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }\n.wavy{width:480px;padding:45px;background:#f3efe8;color:#27324b;border-radius:16px}.wavy small{letter-spacing:.2em;color:#727a8e}.wavy h2{font-size:35px;line-height:1.4}.wavy a{color:#485aa1;text-decoration:underline wavy #7c8de0;text-underline-offset:7px}\n</style>\n</head>\n<body>\n<div class=\"wavy\"><small>EDITOR'S NOTE</small><h2>Make the <a href=\"#details\">details</a><br>feel intentional.</h2></div>\n</body>\n</html>"
+        }
+      ],
+      "technology": "text-decoration-style: wavy",
+      "usage": "拼写提示、文章强调",
+      "caution": "不要把波浪线误作拼写错误，必要时补充文字说明。"
+    },
+    {
+      "id": "effect-108",
+      "number": 108,
+      "name": "浮雕压印文字",
+      "english": "Letterpress Text",
+      "categoryId": "category-5",
+      "description": "通过一明一暗的极小偏移阴影模拟文字压入表面的印刷效果。",
+      "analysis": "上下方向的微小明暗阴影让字形看起来略微压入底色。",
+      "images": [
+        {
+          "alt": "浮雕压印文字代码示例截图",
+          "src": "UI设计效果术语手册_示意图/108.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Letterpress Text</title>\n<style>\n* { box-sizing: border-box; }\nbody { margin: 0; min-height: 100vh; display: grid; place-items: center; background: radial-gradient(circle at 50% 20%, #263655, #101727 75%); color: #f3f6ff; font: 16px/1.5 \"Segoe UI\", sans-serif; }\n@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }\n.letterpress{width:510px;padding:52px;text-align:center;border-radius:15px;background:#d7d2c8;color:#67665f}.letterpress span,.letterpress small{display:block;letter-spacing:.2em;font-size:11px}.letterpress strong{display:block;margin:10px;font:700 57px Georgia,serif;color:#807c74;text-shadow:0 1px #fff9,0 -1px #4f4a4380}\n</style>\n</head>\n<body>\n<div class=\"letterpress\"><span>THE STUDIO</span><strong>letterpress</strong><small>CRAFTED WITH INTENTION</small></div>\n</body>\n</html>"
+        }
+      ],
+      "technology": "text-shadow + 低对比底色",
+      "usage": "品牌标题、纸张风格界面",
+      "caution": "低对比的装饰文字不应承担关键说明。"
+    },
+    {
+      "id": "effect-109",
+      "number": 109,
+      "name": "响应式流体字号",
+      "english": "Fluid Responsive Typography",
+      "categoryId": "category-5",
+      "description": "让标题字号在最小值和最大值之间随视口宽度平滑变化。",
+      "analysis": "字号使用 clamp 设定上下限，中间值随视口变化。",
+      "images": [
+        {
+          "alt": "响应式流体字号代码示例截图",
+          "src": "UI设计效果术语手册_示意图/109.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Fluid Responsive Typography</title>\n<style>\n* { box-sizing: border-box; }\nbody { margin: 0; min-height: 100vh; display: grid; place-items: center; background: radial-gradient(circle at 50% 20%, #263655, #101727 75%); color: #f3f6ff; font: 16px/1.5 \"Segoe UI\", sans-serif; }\n@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }\n.fluid{width:min(600px,90vw);padding:36px;border-radius:16px;background:#293b61}.fluid small{letter-spacing:.2em;color:#c1d3f7}.fluid h1{font-size:clamp(28px,5vw,58px);line-height:1.1;margin:20px 0}.fluid p{color:#c8d6ed}\n</style>\n</head>\n<body>\n<div class=\"fluid\"><small>FLEXIBLE BY DESIGN</small><h1>Ideas have room<br>to grow.</h1><p>Resize the browser to see the typography adapt.</p></div>\n</body>\n</html>"
+        }
+      ],
+      "technology": "clamp() + vw",
+      "usage": "营销页面、专题标题",
+      "caution": "避免仅用视口单位设置字号，以支持用户缩放。"
+    },
+    {
+      "id": "effect-110",
+      "number": 110,
+      "name": "引用引号装饰",
+      "english": "Editorial Pull Quote",
+      "categoryId": "category-5",
+      "description": "以大号引号和边线强化独立摘录的编辑式层次。",
+      "analysis": "左侧竖线与装饰引号共同强调摘录，来源保留语义化 cite。",
+      "images": [
+        {
+          "alt": "引用引号装饰代码示例截图",
+          "src": "UI设计效果术语手册_示意图/110.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Editorial Pull Quote</title>\n<style>\n* { box-sizing: border-box; }\nbody { margin: 0; min-height: 100vh; display: grid; place-items: center; background: radial-gradient(circle at 50% 20%, #263655, #101727 75%); color: #f3f6ff; font: 16px/1.5 \"Segoe UI\", sans-serif; }\n@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }\n.pull{width:520px;margin:0;padding:24px 30px 24px 55px;position:relative;border-left:3px solid #b5caff;background:#293a5a;border-radius:0 14px 14px 0}.pull:before{content:'“';position:absolute;left:15px;top:-3px;font:70px Georgia,serif;color:#9eb8ef}.pull p{font:italic 24px/1.5 Georgia,serif}.pull cite{font-size:12px;color:#bfcee7}\n</style>\n</head>\n<body>\n<blockquote class=\"pull\"><p>Design is how an idea becomes something people can use.</p><cite>— Studio notes</cite></blockquote>\n</body>\n</html>"
+        }
+      ],
+      "technology": "blockquote + 伪元素",
+      "usage": "文章重点、用户评价",
+      "caution": "引用应使用 blockquote 并正确标注来源。"
+    },
+    {
+      "id": "effect-111",
+      "number": 111,
+      "name": "票券打孔卡片",
+      "english": "Perforated Ticket Card",
+      "categoryId": "category-2",
+      "description": "在卡片接缝两侧切出圆形缺口，模拟实体票券。",
+      "analysis": "票根两端以径向渐变切出半圆，接缝虚线表现撕票位置。",
+      "images": [
+        {
+          "alt": "票券打孔卡片代码示例截图",
+          "src": "UI设计效果术语手册_示意图/111.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Perforated Ticket Card</title>\n<style>\n* { box-sizing: border-box; }\nbody { margin: 0; min-height: 100vh; display: grid; place-items: center; background: radial-gradient(circle at 50% 20%, #263655, #101727 75%); color: #f3f6ff; font: 16px/1.5 \"Segoe UI\", sans-serif; }\n@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }\n.ticket{display:flex;width:530px;min-height:200px;color:#293752;filter:drop-shadow(0 10px 20px #0003)}.ticket div{flex:1;padding:32px;background:#f5eddb;border-radius:16px 0 0 16px}.ticket small{letter-spacing:.15em}.ticket aside{width:135px;padding:35px 25px;border-left:2px dashed #b5a99c;background:radial-gradient(circle at 0 0,transparent 13px,#e9dbc2 14px) top left/100% 51% no-repeat,radial-gradient(circle at 0 100%,transparent 13px,#e9dbc2 14px) bottom left/100% 51% no-repeat;border-radius:0 16px 16px 0}.ticket strong{display:block;font-size:42px}\n</style>\n</head>\n<body>\n<article class=\"ticket\"><div><small>STUDIO SESSION</small><h2>Creative workshop</h2><p>Saturday · 10:00 AM</p></div><aside><b>ADMIT</b><strong>01</strong></aside></article>\n</body>\n</html>"
+        }
+      ],
+      "technology": "径向渐变缺口 + 虚线",
+      "usage": "优惠券、入场票",
+      "caution": "票券上的信息与操作需要真实可访问文本。"
+    },
+    {
+      "id": "effect-112",
+      "number": 112,
+      "name": "科技角标边框",
+      "english": "Corner Bracket Frame",
+      "categoryId": "category-2",
+      "description": "只绘制容器的两个对角线段，营造轻量科技边框。",
+      "analysis": "示例在左上与右下绘制对角线框，留出开放式边界。",
+      "images": [
+        {
+          "alt": "科技角标边框代码示例截图",
+          "src": "UI设计效果术语手册_示意图/112.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Corner Bracket Frame</title>\n<style>\n* { box-sizing: border-box; }\nbody { margin: 0; min-height: 100vh; display: grid; place-items: center; background: radial-gradient(circle at 50% 20%, #263655, #101727 75%); color: #f3f6ff; font: 16px/1.5 \"Segoe UI\", sans-serif; }\n@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }\n.bracket{width:500px;padding:55px;text-align:center;background:linear-gradient(#9abfff,#9abfff) left top/35px 2px no-repeat,linear-gradient(#9abfff,#9abfff) left top/2px 35px no-repeat,linear-gradient(#9abfff,#9abfff) right bottom/35px 2px no-repeat,linear-gradient(#9abfff,#9abfff) right bottom/2px 35px no-repeat,#243653}.bracket small{letter-spacing:.2em;color:#bad0fa}.bracket p{color:#cfdaed}\n</style>\n</head>\n<body>\n<div class=\"bracket\"><small>LIVE PREVIEW</small><h2>Spatial interface</h2><p>Four corner markers frame the content.</p></div>\n</body>\n</html>"
+        }
+      ],
+      "technology": "线性渐变 + 对角线框",
+      "usage": "数据面板、预览框",
+      "caution": "不要依赖角标作为唯一聚焦或选中指示。"
+    },
+    {
+      "id": "effect-113",
+      "number": 113,
+      "name": "折角便签卡片",
+      "english": "Folded Corner Note",
+      "categoryId": "category-2",
+      "description": "通过角部三角形表现纸张翻折的立体细节。",
+      "analysis": "右上角三角渐变与阴影模拟纸张翻折。",
+      "images": [
+        {
+          "alt": "折角便签卡片代码示例截图",
+          "src": "UI设计效果术语手册_示意图/113.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Folded Corner Note</title>\n<style>\n* { box-sizing: border-box; }\nbody { margin: 0; min-height: 100vh; display: grid; place-items: center; background: radial-gradient(circle at 50% 20%, #263655, #101727 75%); color: #f3f6ff; font: 16px/1.5 \"Segoe UI\", sans-serif; }\n@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }\n.note{position:relative;width:380px;padding:35px;background:#f6dfa3;color:#554b3b;border-radius:3px;box-shadow:0 12px 24px #0003}.note:after{content:\"\";position:absolute;right:0;top:0;width:38px;height:38px;background:linear-gradient(45deg,#d9ba78 50%,#101727 50%);box-shadow:-3px 3px 5px #0002}.note small{letter-spacing:.15em}\n</style>\n</head>\n<body>\n<article class=\"note\"><h2>A small reminder</h2><p>Good ideas need a little space to breathe.</p><small>NOTE 04</small></article>\n</body>\n</html>"
+        }
+      ],
+      "technology": "linear-gradient + 伪元素",
+      "usage": "便签、提示卡片",
+      "caution": "折角仅为装饰，不能遮住文字。"
+    },
+    {
+      "id": "effect-114",
+      "number": 114,
+      "name": "自适应容器查询卡片",
+      "english": "Container Query Card",
+      "categoryId": "category-2",
+      "description": "根据组件自身宽度而非视口宽度切换布局。",
+      "analysis": "默认竖排在容器超过阈值时切换为图文双列。",
+      "images": [
+        {
+          "alt": "自适应容器查询卡片代码示例截图",
+          "src": "UI设计效果术语手册_示意图/114.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Container Query Card</title>\n<style>\n* { box-sizing: border-box; }\nbody { margin: 0; min-height: 100vh; display: grid; place-items: center; background: radial-gradient(circle at 50% 20%, #263655, #101727 75%); color: #f3f6ff; font: 16px/1.5 \"Segoe UI\", sans-serif; }\n@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }\n.container{width:min(580px,85vw);container-type:inline-size}.container article{display:grid;gap:20px;padding:20px;border-radius:16px;background:#293c5d}.thumb{height:110px;border-radius:10px;background:linear-gradient(135deg,#83a6e8,#a38bc5)}.container small{color:#bfd2f4;letter-spacing:.15em}.container h2{margin:8px 0}.container p{color:#c6d4e9}@container (min-width:420px){.container article{grid-template-columns:160px 1fr;align-items:center}}\n</style>\n</head>\n<body>\n<div class=\"container\"><article><div class=\"thumb\" aria-hidden=\"true\"></div><div><small>COLLECTION</small><h2>Design essentials</h2><p>Reusable ideas for any workspace.</p></div></article></div>\n</body>\n</html>"
+        }
+      ],
+      "technology": "container-type + @container",
+      "usage": "可复用卡片、嵌入面板",
+      "caution": "旧浏览器需保留可读的默认纵向布局。"
+    },
+    {
+      "id": "effect-115",
+      "number": 115,
+      "name": "横向吸附卡片列表",
+      "english": "Scroll Snap Cards",
+      "categoryId": "category-2",
+      "description": "让横向滚动在卡片边缘自动对齐，便于浏览集合。",
+      "analysis": "滚动容器在每张卡片的起点吸附；容器可聚焦并支持键盘滚动。",
+      "images": [
+        {
+          "alt": "横向吸附卡片列表代码示例截图",
+          "src": "UI设计效果术语手册_示意图/115.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Scroll Snap Cards</title>\n<style>\n* { box-sizing: border-box; }\nbody { margin: 0; min-height: 100vh; display: grid; place-items: center; background: radial-gradient(circle at 50% 20%, #263655, #101727 75%); color: #f3f6ff; font: 16px/1.5 \"Segoe UI\", sans-serif; }\n@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }\n.snap{display:flex;gap:14px;width:min(520px,85vw);overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 3px 20px}.snap article{flex:0 0 200px;scroll-snap-align:start;padding:28px;border-radius:14px;background:#465d89;color:#d9e7ff}.snap article:nth-child(even){background:#6d5987}.snap b{display:block;margin-top:55px;color:white}\n</style>\n</head>\n<body>\n<div class=\"snap\" tabindex=\"0\" aria-label=\"Scroll horizontally through collections\"><article>01 <b>Discover</b></article><article>02 <b>Collect</b></article><article>03 <b>Create</b></article><article>04 <b>Share</b></article></div>\n</body>\n</html>"
+        }
+      ],
+      "technology": "overflow-x + scroll-snap-type",
+      "usage": "推荐列表、作品集",
+      "caution": "保留可访问的滚动方式，不应仅依赖触摸滑动。"
+    },
+    {
+      "id": "effect-116",
+      "number": 116,
+      "name": "吸顶表头列表",
+      "english": "Sticky Table Header",
+      "categoryId": "category-6",
+      "description": "滚动长表格时固定表头，帮助用户持续理解各列含义。",
+      "analysis": "表头相对于可聚焦的内部滚动容器固定，向下滚动时仍可见。",
+      "images": [
+        {
+          "alt": "吸顶表头列表代码示例截图",
+          "src": "UI设计效果术语手册_示意图/116.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Sticky Table Header</title>\n<style>\n* { box-sizing: border-box; }\nbody { margin: 0; min-height: 100vh; display: grid; place-items: center; background: radial-gradient(circle at 50% 20%, #263655, #101727 75%); color: #f3f6ff; font: 16px/1.5 \"Segoe UI\", sans-serif; }\n@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }\n.table-wrap{width:460px;max-height:230px;overflow:auto;background:#243550;border-radius:12px}.table-wrap table{border-collapse:collapse;width:100%;text-align:left}.table-wrap caption{padding:14px;background:#314768;text-align:left;font-weight:700}.table-wrap th{position:sticky;top:0;background:#435a80}.table-wrap th,.table-wrap td{padding:12px 18px;border-bottom:1px solid #ffffff15}\n</style>\n</head>\n<body>\n<div class=\"table-wrap\" tabindex=\"0\" aria-label=\"Scrollable task table\"><table><caption>Task queue</caption><thead><tr><th scope=\"col\">Task</th><th scope=\"col\">State</th></tr></thead><tbody><tr><td>Review draft</td><td>Ready</td></tr><tr><td>Export assets</td><td>Running</td></tr><tr><td>Publish notes</td><td>Queued</td></tr><tr><td>Archive files</td><td>Queued</td></tr><tr><td>Sync changes</td><td>Queued</td></tr></tbody></table></div>\n</body>\n</html>"
+        }
+      ],
+      "technology": "position: sticky + 滚动容器",
+      "usage": "日志列表、长数据表",
+      "caution": "滚动容器应可聚焦，并确认表头不会遮挡内容。"
+    },
+    {
+      "id": "effect-117",
+      "number": 117,
+      "name": "色彩强度热力图",
+      "english": "Activity Heatmap",
+      "categoryId": "category-6",
+      "description": "以方格颜色深浅表示一组离散活动值，适合快速浏览分布。",
+      "analysis": "七列网格使用四种颜色等级，文本说明数值范围；数据仅用于示意。",
+      "images": [
+        {
+          "alt": "色彩强度热力图代码示例截图",
+          "src": "UI设计效果术语手册_示意图/117.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Activity Heatmap</title>\n<style>\n* { box-sizing: border-box; }\nbody { margin: 0; min-height: 100vh; display: grid; place-items: center; background: radial-gradient(circle at 50% 20%, #263655, #101727 75%); color: #f3f6ff; font: 16px/1.5 \"Segoe UI\", sans-serif; }\n@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }\n.heat{margin:0;padding:28px;background:#263751;border-radius:14px}.heat figcaption{font-weight:700;margin-bottom:18px}.heat div{display:grid;grid-template-columns:repeat(7,28px);gap:7px}.heat i{height:28px;border-radius:5px;background:#42536d}.heat i[data-v=\"1\"]{background:#447d78}.heat i[data-v=\"2\"]{background:#5cad97}.heat i[data-v=\"3\"]{background:#a5e5c4}.heat small{display:block;margin-top:15px;color:#c0d0e7}\n</style>\n</head>\n<body>\n<figure class=\"heat\"><figcaption>Activity · last 4 weeks</figcaption><div role=\"img\" aria-label=\"Activity values: 0, 1, 2, 3, 2, 1, 0; 1, 2, 3, 1, 2, 0, 3; 2, 1, 3, 0, 1, 2, 3; 2, 1, 0, 2, 3, 2, 1\"><i data-v=\"0\"></i><i data-v=\"1\"></i><i data-v=\"2\"></i><i data-v=\"3\"></i><i data-v=\"2\"></i><i data-v=\"1\"></i><i data-v=\"0\"></i><i data-v=\"1\"></i><i data-v=\"2\"></i><i data-v=\"3\"></i><i data-v=\"1\"></i><i data-v=\"2\"></i><i data-v=\"0\"></i><i data-v=\"3\"></i><i data-v=\"2\"></i><i data-v=\"1\"></i><i data-v=\"3\"></i><i data-v=\"0\"></i><i data-v=\"1\"></i><i data-v=\"2\"></i><i data-v=\"3\"></i><i data-v=\"2\"></i><i data-v=\"1\"></i><i data-v=\"0\"></i><i data-v=\"2\"></i><i data-v=\"3\"></i><i data-v=\"2\"></i><i data-v=\"1\"></i></div><small>Illustrative values · 0 to 3</small></figure>\n</body>\n</html>"
+        }
+      ],
+      "technology": "Grid 网格 + 颜色等级",
+      "usage": "活动日历、使用频率",
+      "caution": "应为每个格子提供可读数值，不能仅依靠颜色。"
+    },
+    {
+      "id": "effect-118",
+      "number": 118,
+      "name": "状态标签胶囊",
+      "english": "Status Pill Badges",
+      "categoryId": "category-6",
+      "description": "在紧凑胶囊中组合状态点和文字，展示任务或服务状态。",
+      "analysis": "每个状态同时显示文字和圆点，使用柔和背景与边框区分。",
+      "images": [
+        {
+          "alt": "状态标签胶囊代码示例截图",
+          "src": "UI设计效果术语手册_示意图/118.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Status Pill Badges</title>\n<style>\n* { box-sizing: border-box; }\nbody { margin: 0; min-height: 100vh; display: grid; place-items: center; background: radial-gradient(circle at 50% 20%, #263655, #101727 75%); color: #f3f6ff; font: 16px/1.5 \"Segoe UI\", sans-serif; }\n@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }\n.statuses{display:flex;gap:14px;flex-wrap:wrap}.statuses span{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border:1px solid;border-radius:999px;font-weight:600}.statuses span:before{content:\"\";width:8px;height:8px;border-radius:50%;background:currentColor}.ready{color:#a1e5c8;background:#2c635144}.pending{color:#f5d894;background:#6c593444}.failed{color:#ffb6bd;background:#70454b44}\n</style>\n</head>\n<body>\n<div class=\"statuses\"><span class=\"ready\">Ready</span><span class=\"pending\">Pending</span><span class=\"failed\">Failed</span></div>\n</body>\n</html>"
+        }
+      ],
+      "technology": "inline-flex + 状态文本",
+      "usage": "任务表、服务监控",
+      "caution": "状态必须有文字，不应只以颜色或小圆点区分。"
+    },
+    {
+      "id": "effect-119",
+      "number": 119,
+      "name": "可移除筛选标签",
+      "english": "Removable Filter Chip",
+      "categoryId": "category-3",
+      "description": "用紧凑标签展示已应用筛选条件，并提供删除入口。",
+      "analysis": "点击删除按钮后移除对应标签、播报状态并移动焦点；示例不连接真实筛选。",
+      "images": [
+        {
+          "alt": "可移除筛选标签代码示例截图",
+          "src": "UI设计效果术语手册_示意图/119.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Removable Filter Chip</title>\n<style>\n* { box-sizing: border-box; }\nbody { margin: 0; min-height: 100vh; display: grid; place-items: center; background: radial-gradient(circle at 50% 20%, #263655, #101727 75%); color: #f3f6ff; font: 16px/1.5 \"Segoe UI\", sans-serif; }\n@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }\n.filters{width:430px;padding:26px;background:#263751;border-radius:14px}.filters p{color:#cbd8ec}.filters #chips{display:flex;gap:10px;flex-wrap:wrap}.filters #chips span{padding:5px 8px 5px 13px;background:#49638c;border-radius:20px}.filters button{margin-left:8px;border:0;border-radius:50%;background:#7089b4;color:white;font-size:18px;cursor:pointer}.filters button:focus-visible{outline:2px solid white}\n</style>\n</head>\n<body>\n<div class=\"filters\"><p id=\"filter-label\">Active filters</p><div id=\"chips\"><span>Design <button type=\"button\" aria-label=\"Remove Design filter\">×</button></span><span>Recent <button type=\"button\" aria-label=\"Remove Recent filter\">×</button></span></div><p id=\"filter-status\" role=\"status\"></p></div><script>document.getElementById('chips').addEventListener('click',function(e){if(e.target.tagName!=='BUTTON')return;const chip=e.target.parentElement;const name=chip.firstChild.textContent.trim();const next=chip.nextElementSibling?.querySelector('button')||chip.previousElementSibling?.querySelector('button');chip.remove();document.getElementById('filter-status').textContent=name+' filter removed';if(next)next.focus();else document.getElementById('filter-label').setAttribute('tabindex','-1'),document.getElementById('filter-label').focus();});</script>\n</body>\n</html>"
+        }
+      ],
+      "technology": "按钮 + DOM 更新",
+      "usage": "筛选栏、标签选择器",
+      "caution": "删除操作需要明确名称，并在移除后把焦点交给合理目标。"
+    },
+    {
+      "id": "effect-120",
+      "number": 120,
+      "name": "显示隐藏密码",
+      "english": "Password Visibility Toggle",
+      "categoryId": "category-3",
+      "description": "在密码输入框旁提供明确的显示与隐藏操作。",
+      "analysis": "按钮切换输入框类型并更新动作文字，输入值不会因切换而丢失。",
+      "images": [
+        {
+          "alt": "显示隐藏密码代码示例截图",
+          "src": "UI设计效果术语手册_示意图/120.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Password Visibility Toggle</title>\n<style>\n* { box-sizing: border-box; }\nbody { margin: 0; min-height: 100vh; display: grid; place-items: center; background: radial-gradient(circle at 50% 20%, #263655, #101727 75%); color: #f3f6ff; font: 16px/1.5 \"Segoe UI\", sans-serif; }\n@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }\n.password{width:390px}.password label{display:block;margin-bottom:9px;font-weight:600}.password div{display:flex;border:1px solid #91a9d8;border-radius:10px;overflow:hidden;background:#22324e}.password input{min-width:0;flex:1;padding:14px;border:0;background:transparent;color:white;font:inherit}.password button{border:0;padding:0 16px;background:#40577e;color:white;font:inherit}\n</style>\n</head>\n<body>\n<div class=\"password\"><label for=\"secret\">Password</label><div><input id=\"secret\" type=\"password\" value=\"example-password\" autocomplete=\"off\"><button type=\"button\" id=\"toggle\">Show</button></div></div><script>const input=document.getElementById('secret');const button=document.getElementById('toggle');button.addEventListener('click',()=>{const show=input.type==='password';input.type=show?'text':'password';button.textContent=show?'Hide':'Show';});</script>\n</body>\n</html>"
+        }
+      ],
+      "technology": "input type 切换 + 按钮",
+      "usage": "登录、修改密码",
+      "caution": "不要自动显示密码；按钮需说明当前动作。"
+    },
+    {
+      "id": "effect-121",
+      "number": 121,
+      "name": "输入字数计数",
+      "english": "Character Count Field",
+      "categoryId": "category-3",
+      "description": "在输入区域旁实时展示当前字数与允许上限。",
+      "analysis": "输入事件更新计数文本，maxlength 同时限制输入长度。",
+      "images": [
+        {
+          "alt": "输入字数计数代码示例截图",
+          "src": "UI设计效果术语手册_示意图/121.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Character Count Field</title>\n<style>\n* { box-sizing: border-box; }\nbody { margin: 0; min-height: 100vh; display: grid; place-items: center; background: radial-gradient(circle at 50% 20%, #263655, #101727 75%); color: #f3f6ff; font: 16px/1.5 \"Segoe UI\", sans-serif; }\n@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }\n.counter{width:420px}.counter label{display:block;margin-bottom:9px;font-weight:600}.counter textarea{width:100%;resize:vertical;padding:14px;border:1px solid #8da6d7;border-radius:10px;background:#22324e;color:white;font:inherit}.counter p{text-align:right;margin:5px 0;color:#c2d2ec;font-size:12px}\n</style>\n</head>\n<body>\n<div class=\"counter\"><label for=\"bio\">Short description</label><textarea id=\"bio\" maxlength=\"80\" rows=\"3\" aria-describedby=\"count\">A little note</textarea><p id=\"count\" aria-live=\"polite\">13 / 80</p></div><script>const field=document.getElementById('bio');const count=document.getElementById('count');function update(){count.textContent=field.value.length+' / '+field.maxLength;}field.addEventListener('input',update);update();</script>\n</body>\n</html>"
+        }
+      ],
+      "technology": "maxlength + input 事件",
+      "usage": "简介、评论输入",
+      "caution": "不能仅靠颜色提示上限；计数规则应与后端一致。"
+    },
+    {
+      "id": "effect-122",
+      "number": 122,
+      "name": "可清空搜索框",
+      "english": "Clearable Search Input",
+      "categoryId": "category-3",
+      "description": "在搜索框旁提供清空按钮，快速恢复到空查询状态。",
+      "analysis": "清空按钮重置输入、触发 input 事件并恢复焦点。",
+      "images": [
+        {
+          "alt": "可清空搜索框代码示例截图",
+          "src": "UI设计效果术语手册_示意图/122.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Clearable Search Input</title>\n<style>\n* { box-sizing: border-box; }\nbody { margin: 0; min-height: 100vh; display: grid; place-items: center; background: radial-gradient(circle at 50% 20%, #263655, #101727 75%); color: #f3f6ff; font: 16px/1.5 \"Segoe UI\", sans-serif; }\n@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }\n.search{width:420px}.search label{display:block;margin-bottom:9px;font-weight:600}.search div{display:flex;border:1px solid #8da6d7;border-radius:10px;background:#22324e;overflow:hidden}.search input{flex:1;min-width:0;padding:14px;border:0;background:transparent;color:white;font:inherit}.search button{padding:0 18px;border:0;background:#40577e;color:white;font:inherit}\n</style>\n</head>\n<body>\n<form class=\"search\" role=\"search\"><label for=\"query\">Search library</label><div><input id=\"query\" type=\"search\" value=\"visual design\"><button id=\"clear\" type=\"button\">Clear</button></div></form><script>const field=document.getElementById('query');document.getElementById('clear').addEventListener('click',()=>{field.value='';field.dispatchEvent(new Event('input',{bubbles:true}));field.focus();});</script>\n</body>\n</html>"
+        }
+      ],
+      "technology": "search 输入框 + 按钮",
+      "usage": "站内检索、列表筛选",
+      "caution": "清空后应将焦点放回搜索框，实际筛选需连接业务数据。"
+    },
+    {
+      "id": "effect-123",
+      "number": 123,
+      "name": "分格验证码输入",
+      "english": "One-Time Code Input",
+      "categoryId": "category-3",
+      "description": "用一条实际输入框和等距字间距呈现验证码分格效果。",
+      "analysis": "单个输入框保留原生粘贴与自动填充能力，通过字间距模拟分格。",
+      "images": [
+        {
+          "alt": "分格验证码输入代码示例截图",
+          "src": "UI设计效果术语手册_示意图/123.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>One-Time Code Input</title>\n<style>\n* { box-sizing: border-box; }\nbody { margin: 0; min-height: 100vh; display: grid; place-items: center; background: radial-gradient(circle at 50% 20%, #263655, #101727 75%); color: #f3f6ff; font: 16px/1.5 \"Segoe UI\", sans-serif; }\n@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }\n.otp{width:390px}.otp label{font-weight:700}.otp p,.otp small{color:#c2d2ec}.otp input{display:block;width:100%;padding:14px 18px;border:1px solid #91a9d8;border-radius:10px;background:#22324e;color:white;font:24px monospace;letter-spacing:.6em}.otp small{display:block;margin-top:8px}\n</style>\n</head>\n<body>\n<div class=\"otp\"><label for=\"code\">Verification code</label><p>Enter the six-digit code.</p><input id=\"code\" type=\"text\" inputmode=\"numeric\" autocomplete=\"one-time-code\" maxlength=\"6\" pattern=\"[0-9]{6}\" aria-describedby=\"code-hint\"><small id=\"code-hint\">Six digits</small></div>\n</body>\n</html>"
+        }
+      ],
+      "technology": "单一 input + letter-spacing",
+      "usage": "一次性验证码、PIN 输入",
+      "caution": "禁止强制读取或自动提交；应支持粘贴和自动填充。"
+    },
+    {
+      "id": "effect-124",
+      "number": 124,
+      "name": "自适应高度文本框",
+      "english": "Auto-Growing Textarea",
+      "categoryId": "category-3",
+      "description": "输入内容增加时动态扩展文本框，减少内部滚动。",
+      "analysis": "输入后根据 scrollHeight 调整高度，并限制最大高度为 220 像素。",
+      "images": [
+        {
+          "alt": "自适应高度文本框代码示例截图",
+          "src": "UI设计效果术语手册_示意图/124.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Auto-Growing Textarea</title>\n<style>\n* { box-sizing: border-box; }\nbody { margin: 0; min-height: 100vh; display: grid; place-items: center; background: radial-gradient(circle at 50% 20%, #263655, #101727 75%); color: #f3f6ff; font: 16px/1.5 \"Segoe UI\", sans-serif; }\n@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }\n.grow{width:420px}.grow label{display:block;margin-bottom:9px;font-weight:600}.grow textarea{width:100%;min-height:76px;max-height:220px;resize:vertical;padding:14px;border:1px solid #91a9d8;border-radius:10px;background:#22324e;color:white;font:inherit;line-height:1.5}\n</style>\n</head>\n<body>\n<div class=\"grow\"><label for=\"message\">Message</label><textarea id=\"message\" rows=\"2\">Hello! Add a few more lines here.</textarea></div><script>const field=document.getElementById('message');function resize(){field.style.height='auto';field.style.height=Math.min(field.scrollHeight,220)+'px';}field.addEventListener('input',resize);resize();</script>\n</body>\n</html>"
+        }
+      ],
+      "technology": "scrollHeight + input 事件",
+      "usage": "评论、即时消息",
+      "caution": "应保留手动调整和最大高度，避免长内容占满屏幕。"
+    },
+    {
+      "id": "effect-125",
+      "number": 125,
+      "name": "分段操作按钮",
+      "english": "Split Action Button",
+      "categoryId": "category-3",
+      "description": "将主要动作与更多操作入口放在同一视觉组中。",
+      "analysis": "主按钮和原生折叠菜单共享外观，但保持独立操作。",
+      "images": [
+        {
+          "alt": "分段操作按钮代码示例截图",
+          "src": "UI设计效果术语手册_示意图/125.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Split Action Button</title>\n<style>\n* { box-sizing: border-box; }\nbody { margin: 0; min-height: 100vh; display: grid; place-items: center; background: radial-gradient(circle at 50% 20%, #263655, #101727 75%); color: #f3f6ff; font: 16px/1.5 \"Segoe UI\", sans-serif; }\n@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }\n.split{display:inline-flex;align-items:start}.split>button,.split summary{padding:14px 20px;border:0;background:#a9c5ff;color:#1c2b45;font:600 16px sans-serif}.split>button{border-radius:9px 0 0 9px}.split details{position:relative}.split summary{border-left:1px solid #627eac;border-radius:0 9px 9px 0;cursor:pointer;list-style:none}.split details div{position:absolute;right:0;top:50px;width:160px;padding:7px;background:#304463;border-radius:9px}.split details button{display:block;width:100%;padding:9px;border:0;text-align:left;background:transparent;color:white}\n</style>\n</head>\n<body>\n<div class=\"split\"><button type=\"button\">Save draft</button><details><summary aria-label=\"More save options\">▾</summary><div><button type=\"button\">Save a copy</button><button type=\"button\">Export</button></div></details></div>\n</body>\n</html>"
+        }
+      ],
+      "technology": "button + details",
+      "usage": "编辑器工具栏、发布操作",
+      "caution": "主按钮和更多菜单应分别具有清晰名称；复杂菜单需额外管理焦点。"
+    },
+    {
+      "id": "effect-126",
+      "number": 126,
+      "name": "交叉淡入图片切换",
+      "english": "Crossfade Image Transition",
+      "categoryId": "category-7",
+      "description": "让两层画面通过透明度交替呈现，以实现柔和的状态切换。",
+      "analysis": "按钮切换 aria-pressed，伪元素透明度变化形成两种画面的交叉淡入。",
+      "images": [
+        {
+          "alt": "交叉淡入图片切换代码示例截图",
+          "src": "UI设计效果术语手册_示意图/126.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Crossfade Image Transition</title>\n<style>\n* { box-sizing: border-box; }\nbody { margin: 0; min-height: 100vh; display: grid; place-items: center; background: radial-gradient(circle at 50% 20%, #263655, #101727 75%); color: #f3f6ff; font: 16px/1.5 \"Segoe UI\", sans-serif; }\n@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }\n.cross-wrap{text-align:center}.cross{position:relative;width:460px;height:245px;overflow:hidden;border:0;border-radius:16px;background:linear-gradient(145deg,#e1b5a8,#6b83b9);color:white}.cross:before{content:\"\";position:absolute;inset:0;opacity:0;background:linear-gradient(145deg,#8ecbbf,#3d6187);transition:opacity .5s}.cross[aria-pressed=true]:before{opacity:1}.cross span{position:relative;padding:9px 15px;border-radius:8px;background:#18263dbb}.cross-wrap p{color:#c5d4eb}\n</style>\n</head>\n<body>\n<div class=\"cross-wrap\"><button id=\"cross\" class=\"cross\" type=\"button\" aria-pressed=\"false\"><span>Switch scene</span></button><p>Click to change the scene</p></div><script>const button=document.getElementById('cross');button.addEventListener('click',()=>{const active=button.getAttribute('aria-pressed')==='true';button.setAttribute('aria-pressed',String(!active));});</script>\n</body>\n</html>"
+        }
+      ],
+      "technology": "两层背景 + opacity transition",
+      "usage": "封面切换、主题预览",
+      "caution": "不要自动轮播重要内容；减少动态效果时应禁用过渡。"
+    },
+    {
+      "id": "effect-127",
+      "number": 127,
+      "name": "裁切多边形图像",
+      "english": "Polygon Clip Path",
+      "categoryId": "category-7",
+      "description": "使用多边形路径裁切媒体内容，形成非矩形的封面轮廓。",
+      "analysis": "多边形裁切改变外轮廓，内部保留独立的抽象风景渐变。",
+      "images": [
+        {
+          "alt": "裁切多边形图像代码示例截图",
+          "src": "UI设计效果术语手册_示意图/127.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Polygon Clip Path</title>\n<style>\n* { box-sizing: border-box; }\nbody { margin: 0; min-height: 100vh; display: grid; place-items: center; background: radial-gradient(circle at 50% 20%, #263655, #101727 75%); color: #f3f6ff; font: 16px/1.5 \"Segoe UI\", sans-serif; }\n@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }\n.polygon{width:440px;height:260px;clip-path:polygon(10% 0,100% 0,90% 100%,0 100%);background:radial-gradient(circle at 68% 30%,#f8d7aa 0 12%,transparent 12.5%),linear-gradient(145deg,#b6b4db 0 45%,#687eab 45% 70%,#344b73 70%)}\n</style>\n</head>\n<body>\n<div class=\"polygon\" role=\"img\" aria-label=\"Abstract geometric landscape\"></div>\n</body>\n</html>"
+        }
+      ],
+      "technology": "clip-path: polygon",
+      "usage": "人物封面、展示海报",
+      "caution": "需要为不支持裁切的环境保留正常矩形显示。"
+    },
+    {
+      "id": "effect-128",
+      "number": 128,
+      "name": "媒体固定比例画框",
+      "english": "Aspect Ratio Media Frame",
+      "categoryId": "category-7",
+      "description": "以固定比例预留媒体空间，减少加载时的布局跳动。",
+      "analysis": "容器保持 16:9 并随父级宽度缩放，示例使用本地渐变替代外部图片。",
+      "images": [
+        {
+          "alt": "媒体固定比例画框代码示例截图",
+          "src": "UI设计效果术语手册_示意图/128.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Aspect Ratio Media Frame</title>\n<style>\n* { box-sizing: border-box; }\nbody { margin: 0; min-height: 100vh; display: grid; place-items: center; background: radial-gradient(circle at 50% 20%, #263655, #101727 75%); color: #f3f6ff; font: 16px/1.5 \"Segoe UI\", sans-serif; }\n@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }\n.frame{width:min(500px,80vw);margin:0}.frame div{aspect-ratio:16/9;display:grid;place-items:center;border-radius:16px;background:linear-gradient(160deg,#94b0df,#6179a9 48%,#324b72 49%)}.frame span{padding:7px 12px;border-radius:6px;background:#142039bb}.frame figcaption{margin-top:12px;color:#c8d5ea}\n</style>\n</head>\n<body>\n<figure class=\"frame\"><div role=\"img\" aria-label=\"Abstract mountain landscape\"><span>16 : 9</span></div><figcaption>Responsive media frame</figcaption></figure>\n</body>\n</html>"
+        }
+      ],
+      "technology": "aspect-ratio + object-fit",
+      "usage": "视频缩略图、商品封面",
+      "caution": "实际图片需补充 alt 与原始宽高以支持无障碍和性能。"
+    },
+    {
+      "id": "effect-129",
+      "number": 129,
+      "name": "悬停图像去色",
+      "english": "Grayscale Hover Reveal",
+      "categoryId": "category-7",
+      "description": "通过灰度和还原彩色之间的过渡，强调当前悬停或聚焦的媒体。",
+      "analysis": "默认去色，鼠标悬停或键盘聚焦时还原色彩；图片为纯 CSS 渐变示意。",
+      "images": [
+        {
+          "alt": "悬停图像去色代码示例截图",
+          "src": "UI设计效果术语手册_示意图/129.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Grayscale Hover Reveal</title>\n<style>\n* { box-sizing: border-box; }\nbody { margin: 0; min-height: 100vh; display: grid; place-items: center; background: radial-gradient(circle at 50% 20%, #263655, #101727 75%); color: #f3f6ff; font: 16px/1.5 \"Segoe UI\", sans-serif; }\n@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }\n.gray{display:flex;align-items:end;width:440px;height:250px;padding:24px;border-radius:16px;background:radial-gradient(circle at 70% 30%,#f4cba3 0 11%,transparent 12%),linear-gradient(150deg,#b9a2c6,#6f9bc1 50%,#455b7b);filter:grayscale(1);transition:filter .35s;color:white}.gray:hover,.gray:focus-visible{filter:grayscale(0)}.gray span{padding:7px 10px;background:#18263dbb;border-radius:6px}\n</style>\n</head>\n<body>\n<a class=\"gray\" href=\"#project\" aria-label=\"View featured project\"><span>VIEW PROJECT ↗</span></a>\n</body>\n</html>"
+        }
+      ],
+      "technology": "filter: grayscale + transition",
+      "usage": "项目画廊、人物列表",
+      "caution": "交互信息不应只靠颜色，并提供键盘聚焦效果。"
+    },
+    {
+      "id": "effect-130",
+      "number": 130,
+      "name": "图像滑动揭示标签",
+      "english": "Image Caption Reveal",
+      "categoryId": "category-7",
+      "description": "将说明条放在画面底部，在悬停或键盘聚焦时滑入。",
+      "analysis": "标题始终保留一部分可见，悬停或聚焦时展开；无悬停设备默认显示完整内容。",
+      "images": [
+        {
+          "alt": "图像滑动揭示标签代码示例截图",
+          "src": "UI设计效果术语手册_示意图/130.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Image Caption Reveal</title>\n<style>\n* { box-sizing: border-box; }\nbody { margin: 0; min-height: 100vh; display: grid; place-items: center; background: radial-gradient(circle at 50% 20%, #263655, #101727 75%); color: #f3f6ff; font: 16px/1.5 \"Segoe UI\", sans-serif; }\n@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }\n.reveal{position:relative;display:block;width:440px;height:250px;overflow:hidden;border-radius:16px;background:linear-gradient(155deg,#d1b3a5,#7597bb 52%,#35546c);color:white}.reveal span{position:absolute;left:0;right:0;bottom:0;padding:18px;background:#101b2cdd;transform:translateY(55%);transition:transform .3s}.reveal small{display:block;color:#cad9ef}.reveal:hover span,.reveal:focus-visible span{transform:translateY(0)}@media(hover:none){.reveal span{transform:none}}\n</style>\n</head>\n<body>\n<a class=\"reveal\" href=\"#details\"><span>Coastal study <small>Open project ↗</small></span></a>\n</body>\n</html>"
+        }
+      ],
+      "technology": "transform + :focus-visible",
+      "usage": "作品卡片、相册入口",
+      "caution": "重要说明不应仅在悬停时出现，触屏也需可获取。"
+    },
+    {
+      "id": "effect-131",
+      "number": 131,
+      "name": "编号分页导航",
+      "english": "Pagination Navigation",
+      "categoryId": "category-4",
+      "description": "提供连续页码与前后页入口，突出当前页面。",
+      "analysis": "每个页码是独立链接，当前页通过语义属性和实心背景标识。",
+      "images": [
+        {
+          "alt": "编号分页导航代码示例截图",
+          "src": "UI设计效果术语手册_示意图/131.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Pagination Navigation</title>\n<style>\n* { box-sizing: border-box; }\nbody { margin: 0; min-height: 100vh; display: grid; place-items: center; background: radial-gradient(circle at 50% 20%, #263655, #101727 75%); color: #f3f6ff; font: 16px/1.5 \"Segoe UI\", sans-serif; }\n@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }\n.pagination{display:flex;gap:8px}.pagination a{display:grid;place-items:center;width:42px;height:42px;border:1px solid #8fa7d3;border-radius:9px;color:#d7e4f8;text-decoration:none}.pagination a[aria-current=page]{background:#b3c9ff;color:#1c2b45;border-color:#b3c9ff;font-weight:700}.pagination a:focus-visible{outline:2px solid white;outline-offset:3px}\n</style>\n</head>\n<body>\n<nav class=\"pagination\" aria-label=\"Pagination\"><a href=\"#page-1\" aria-label=\"Previous page\">←</a><a href=\"#page-1\">1</a><a href=\"#page-2\" aria-current=\"page\">2</a><a href=\"#page-3\">3</a><a href=\"#page-3\" aria-label=\"Next page\">→</a></nav>\n</body>\n</html>"
+        }
+      ],
+      "technology": "nav + aria-current",
+      "usage": "搜索结果、表格分页",
+      "caution": "链接需指向真实页面，当前项使用 aria-current。"
+    },
+    {
+      "id": "effect-132",
+      "number": 132,
+      "name": "语义化面包屑",
+      "english": "Semantic Breadcrumb Trail",
+      "categoryId": "category-4",
+      "description": "显示当前页面在站点层级中的位置，并提供父级跳转。",
+      "analysis": "有序列表按层级排列链接，当前页面使用 aria-current 标识。",
+      "images": [
+        {
+          "alt": "语义化面包屑代码示例截图",
+          "src": "UI设计效果术语手册_示意图/132.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Semantic Breadcrumb Trail</title>\n<style>\n* { box-sizing: border-box; }\nbody { margin: 0; min-height: 100vh; display: grid; place-items: center; background: radial-gradient(circle at 50% 20%, #263655, #101727 75%); color: #f3f6ff; font: 16px/1.5 \"Segoe UI\", sans-serif; }\n@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }\n.breadcrumbs{padding:20px 25px;border-radius:12px;background:#263751}.breadcrumbs ol{display:flex;flex-wrap:wrap;gap:12px;list-style:none;margin:0;padding:0}.breadcrumbs li+li:before{content:\"/\";margin-right:12px;color:#879ab9}.breadcrumbs a{color:#c6d8fa}.breadcrumbs li[aria-current]{color:white;font-weight:700}\n</style>\n</head>\n<body>\n<nav class=\"breadcrumbs\" aria-label=\"Breadcrumb\"><ol><li><a href=\"#home\">Home</a></li><li><a href=\"#library\">Library</a></li><li aria-current=\"page\">Design</li></ol></nav>\n</body>\n</html>"
+        }
+      ],
+      "technology": "nav + ol + aria-current",
+      "usage": "内容详情、文档路径",
+      "caution": "当前项可为文本，不应被当作普通链接误导。"
+    },
+    {
+      "id": "effect-133",
+      "number": 133,
+      "name": "底部安全区导航",
+      "english": "Safe Area Bottom Navigation",
+      "categoryId": "category-4",
+      "description": "在底部导航内容后预留设备安全区域，避免与系统手势区域重叠。",
+      "analysis": "底部 padding 合并固定间距和系统安全区，当前项有文本和背景标识。",
+      "images": [
+        {
+          "alt": "底部安全区导航代码示例截图",
+          "src": "UI设计效果术语手册_示意图/133.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Safe Area Bottom Navigation</title>\n<style>\n* { box-sizing: border-box; }\nbody { margin: 0; min-height: 100vh; display: grid; place-items: center; background: radial-gradient(circle at 50% 20%, #263655, #101727 75%); color: #f3f6ff; font: 16px/1.5 \"Segoe UI\", sans-serif; }\n@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }\n.bottom-nav{display:flex;width:min(500px,90vw);padding:12px 15px calc(12px + env(safe-area-inset-bottom));border:1px solid #8da6d755;border-radius:15px;background:#263751}.bottom-nav a{flex:1;display:grid;justify-items:center;gap:2px;padding:6px;color:#bdcce6;text-decoration:none;font-size:12px}.bottom-nav b{font-size:24px}.bottom-nav a[aria-current=page]{color:#fff;background:#a9c5ff22;border-radius:9px}\n</style>\n</head>\n<body>\n<nav class=\"bottom-nav\" aria-label=\"Primary\"><a href=\"#home\" aria-current=\"page\"><b>⌂</b>Home</a><a href=\"#search\"><b>⌕</b>Search</a><a href=\"#profile\"><b>○</b>Profile</a></nav>\n</body>\n</html>"
+        }
+      ],
+      "technology": "env(safe-area-inset-bottom)",
+      "usage": "移动网页、全屏应用",
+      "caution": "实际安全区数值依设备而异，仍需保证足够点击面积。"
+    },
+    {
+      "id": "effect-134",
+      "number": 134,
+      "name": "选择状态文件夹树",
+      "english": "Selected Folder Tree",
+      "categoryId": "category-4",
+      "description": "通过缩进与当前页标识展示文件夹层级。",
+      "analysis": "嵌套列表表达层级，当前链接通过 aria-current 和背景标识。",
+      "images": [
+        {
+          "alt": "选择状态文件夹树代码示例截图",
+          "src": "UI设计效果术语手册_示意图/134.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Selected Folder Tree</title>\n<style>\n* { box-sizing: border-box; }\nbody { margin: 0; min-height: 100vh; display: grid; place-items: center; background: radial-gradient(circle at 50% 20%, #263655, #101727 75%); color: #f3f6ff; font: 16px/1.5 \"Segoe UI\", sans-serif; }\n@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }\n.folders{width:290px;padding:22px;border-radius:14px;background:#263751}.folders ul{list-style:none;padding-left:18px;margin:5px 0}.folders>ul{padding:0}.folders li{padding:4px;color:#cbd9ee}.folders a{display:block;padding:5px 9px;border-radius:6px;color:#cbd9ee;text-decoration:none}.folders a[aria-current=page]{background:#9fbaff30;color:white}\n</style>\n</head>\n<body>\n<nav class=\"folders\" aria-label=\"Folders\"><ul><li>Workspace<ul><li><a href=\"#assets\">Assets</a></li><li><a href=\"#design\" aria-current=\"page\">Design</a><ul><li><a href=\"#icons\">Icons</a></li></ul></li><li><a href=\"#notes\">Notes</a></li></ul></li></ul></nav>\n</body>\n</html>"
+        }
+      ],
+      "technology": "嵌套列表 + aria-current",
+      "usage": "文档目录、项目侧栏",
+      "caution": "本示例是普通链接列表，不提供完整 ARIA tree 键盘模型。"
+    },
+    {
+      "id": "effect-135",
+      "number": 135,
+      "name": "消息气泡对话",
+      "english": "Chat Message Bubbles",
+      "categoryId": "category-2",
+      "description": "通过左右对齐和不同底色区分对话双方的消息。",
+      "analysis": "消息以不同对齐与圆角展示，发送者和时间明确写出。",
+      "images": [
+        {
+          "alt": "消息气泡对话代码示例截图",
+          "src": "UI设计效果术语手册_示意图/135.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Chat Message Bubbles</title>\n<style>\n* { box-sizing: border-box; }\nbody { margin: 0; min-height: 100vh; display: grid; place-items: center; background: radial-gradient(circle at 50% 20%, #263655, #101727 75%); color: #f3f6ff; font: 16px/1.5 \"Segoe UI\", sans-serif; }\n@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }\n.chat{width:460px;padding:22px;border-radius:16px;background:#202f49}.chat p{display:flex;flex-direction:column;align-items:start;margin:12px 0}.chat p+ p{align-items:end}.chat small{color:#b8c8e2;margin-bottom:4px}.chat span{padding:12px 15px;border-radius:14px 14px 14px 3px;background:#405575}.chat p+ p span{border-radius:14px 14px 3px 14px;background:#7d9cdb;color:#17233c}\n</style>\n</head>\n<body>\n<div class=\"chat\"><p><small>Alex · 10:24</small><span>Have you seen the new draft?</span></p><p><small>Me · 10:25</small><span>Yes, it looks great!</span></p></div>\n</body>\n</html>"
+        }
+      ],
+      "technology": "flex 列布局 + 消息气泡",
+      "usage": "客服聊天、消息页面",
+      "caution": "发送者和时间应以文本提供，不应只靠左右位置区分。"
+    },
+    {
+      "id": "effect-136",
+      "number": 136,
+      "name": "通知中心列表",
+      "english": "Notification List",
+      "categoryId": "category-6",
+      "description": "以未读指示、标题和时间组成可浏览的通知列表。",
+      "analysis": "未读点辅助视觉扫描，Unread 文字也明确传达未读状态。",
+      "images": [
+        {
+          "alt": "通知中心列表代码示例截图",
+          "src": "UI设计效果术语手册_示意图/136.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Notification List</title>\n<style>\n* { box-sizing: border-box; }\nbody { margin: 0; min-height: 100vh; display: grid; place-items: center; background: radial-gradient(circle at 50% 20%, #263655, #101727 75%); color: #f3f6ff; font: 16px/1.5 \"Segoe UI\", sans-serif; }\n@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }\n.notifications{width:470px;padding:22px;background:#263751;border-radius:15px}.notifications h2{font-size:18px;margin:0 0 14px}.notifications ul{list-style:none;padding:0;margin:0}.notifications li{display:flex;gap:12px;padding:12px 0;border-top:1px solid #ffffff1a}.dot{width:8px;height:8px;flex:none;margin-top:8px;border-radius:50%;background:#9fc0ff}.dot.muted{background:#697890}.notifications small{color:#afc7f7}.notifications p{margin:4px 0;color:#c4d2e8}.notifications time{margin-left:auto;color:#b4c5dc}\n</style>\n</head>\n<body>\n<section class=\"notifications\"><h2>Notifications</h2><ul><li><span class=\"dot\" aria-hidden=\"true\"></span><div><b>New comment</b> <small>Unread</small><p>Alex replied to your draft.</p></div><time>2m</time></li><li><span class=\"dot muted\" aria-hidden=\"true\"></span><div><b>Export ready</b><p>Your file is ready to download.</p></div><time>1h</time></li></ul></section>\n</body>\n</html>"
+        }
+      ],
+      "technology": "语义列表 + 可读状态",
+      "usage": "消息中心、任务更新",
+      "caution": "未读状态必须以文字或可访问名称传达。"
+    },
+    {
+      "id": "effect-137",
+      "number": 137,
+      "name": "任务完成清单",
+      "english": "Task Checklist",
+      "categoryId": "category-6",
+      "description": "使用复选框记录多个独立任务的完成状态。",
+      "analysis": "每一项使用原生复选框，选中项额外显示删除线。",
+      "images": [
+        {
+          "alt": "任务完成清单代码示例截图",
+          "src": "UI设计效果术语手册_示意图/137.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Task Checklist</title>\n<style>\n* { box-sizing: border-box; }\nbody { margin: 0; min-height: 100vh; display: grid; place-items: center; background: radial-gradient(circle at 50% 20%, #263655, #101727 75%); color: #f3f6ff; font: 16px/1.5 \"Segoe UI\", sans-serif; }\n@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }\n.tasks{width:390px;padding:20px 24px;border:1px solid #829ac6;border-radius:14px;background:#263751}.tasks legend{padding:0 8px;font-weight:700}.tasks label{display:flex;gap:12px;align-items:center;padding:11px 0}.tasks input{width:18px;height:18px;accent-color:#a9c5ff}.tasks input:checked+span{text-decoration:line-through;color:#b6c4d9}\n</style>\n</head>\n<body>\n<fieldset class=\"tasks\"><legend>Launch checklist</legend><label><input type=\"checkbox\" checked><span>Review content</span></label><label><input type=\"checkbox\"><span>Confirm accessibility</span></label><label><input type=\"checkbox\"><span>Publish update</span></label></fieldset>\n</body>\n</html>"
+        }
+      ],
+      "technology": "fieldset + checkbox",
+      "usage": "待办、流程检查",
+      "caution": "示例为本地状态，实际项目需要保存和同步数据。"
+    },
+    {
+      "id": "effect-138",
+      "number": 138,
+      "name": "悬浮提示标记",
+      "english": "Inline Help Disclosure",
+      "categoryId": "category-3",
+      "description": "将辅助说明放入可按需展开的提示控件。",
+      "analysis": "通过原生详情控件展开辅助解释，不干扰主输入框。",
+      "images": [
+        {
+          "alt": "悬浮提示标记代码示例截图",
+          "src": "UI设计效果术语手册_示意图/138.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Inline Help Disclosure</title>\n<style>\n* { box-sizing: border-box; }\nbody { margin: 0; min-height: 100vh; display: grid; place-items: center; background: radial-gradient(circle at 50% 20%, #263655, #101727 75%); color: #f3f6ff; font: 16px/1.5 \"Segoe UI\", sans-serif; }\n@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }\n.help{width:420px}.help label{display:block;font-weight:700;margin-bottom:8px}.help details{margin-bottom:10px;padding:10px 14px;border-radius:9px;background:#304463}.help summary{cursor:pointer;color:#d5e5ff}.help p{color:#c4d4ec;font-size:13px}.help input{width:100%;padding:13px;border:1px solid #91a9d8;border-radius:9px;background:#22324e;color:white;font:inherit}\n</style>\n</head>\n<body>\n<div class=\"help\"><label for=\"workspace\">Workspace name</label><details open><summary>Why is this needed?</summary><p>This name helps your team identify the workspace.</p></details><input id=\"workspace\" value=\"Design Studio\"></div>\n</body>\n</html>"
+        }
+      ],
+      "technology": "details + summary",
+      "usage": "复杂字段说明、设置帮助",
+      "caution": "不要把必填规则或唯一说明藏在默认关闭的提示中。"
+    },
+    {
+      "id": "effect-139",
+      "number": 139,
+      "name": "复制文本反馈",
+      "english": "Copyable Text Field",
+      "categoryId": "category-3",
+      "description": "在只读文本旁提供复制按钮，并明确显示复制成功或失败。",
+      "analysis": "复制成功后显示状态；失败时选中文本并提示手动复制。",
+      "images": [
+        {
+          "alt": "复制文本反馈代码示例截图",
+          "src": "UI设计效果术语手册_示意图/139.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Copyable Text Field</title>\n<style>\n* { box-sizing: border-box; }\nbody { margin: 0; min-height: 100vh; display: grid; place-items: center; background: radial-gradient(circle at 50% 20%, #263655, #101727 75%); color: #f3f6ff; font: 16px/1.5 \"Segoe UI\", sans-serif; }\n@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }\n.copy-field{width:440px}.copy-field label{display:block;margin-bottom:9px;font-weight:700}.copy-field div{display:flex;border:1px solid #91a9d8;border-radius:9px;overflow:hidden}.copy-field input{min-width:0;flex:1;padding:14px;border:0;background:#22324e;color:white}.copy-field button{padding:0 18px;border:0;background:#abc4ff;color:#1d2943;font-weight:700}.copy-field p{min-height:24px;color:#c8d8ed;font-size:13px}\n</style>\n</head>\n<body>\n<div class=\"copy-field\"><label for=\"share\">Share link</label><div><input id=\"share\" readonly value=\"https://example.com/design\"><button id=\"copy\" type=\"button\">Copy</button></div><p id=\"copy-status\" role=\"status\"></p></div><script>const input=document.getElementById('share');document.getElementById('copy').addEventListener('click',async()=>{try{if(!navigator.clipboard)throw new Error('Clipboard unavailable');await navigator.clipboard.writeText(input.value);document.getElementById('copy-status').textContent='Copied';}catch(error){console.error(error);input.select();document.getElementById('copy-status').textContent='Copy unavailable; text selected for manual copy.';}});</script>\n</body>\n</html>"
+        }
+      ],
+      "technology": "Clipboard API + 状态提示",
+      "usage": "分享链接、配置值",
+      "caution": "剪贴板可能因权限或非安全上下文不可用，需允许手动复制。"
+    },
+    {
+      "id": "effect-140",
+      "number": 140,
+      "name": "悬浮编辑选中框",
+      "english": "Selection Outline Handles",
+      "categoryId": "category-2",
+      "description": "以边框与控制点表现被选中的画布对象。",
+      "analysis": "四角控制点位于选择框边界；示例作为静态图示，不实现拖拽。",
+      "images": [
+        {
+          "alt": "悬浮编辑选中框代码示例截图",
+          "src": "UI设计效果术语手册_示意图/140.png"
+        }
+      ],
+      "codes": [
+        {
+          "language": "html",
+          "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Selection Outline Handles</title>\n<style>\n* { box-sizing: border-box; }\nbody { margin: 0; min-height: 100vh; display: grid; place-items: center; background: radial-gradient(circle at 50% 20%, #263655, #101727 75%); color: #f3f6ff; font: 16px/1.5 \"Segoe UI\", sans-serif; }\n@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }\n.selection{position:relative;width:330px;height:200px;border:2px solid #b3caff}.selection div{position:absolute;inset:6px;background:linear-gradient(135deg,#a291c9,#526eaa);border-radius:4px}.selection i{position:absolute;width:10px;height:10px;background:white;border:2px solid #7d9ce5;z-index:1}.selection i:nth-of-type(1){left:-6px;top:-6px}.selection i:nth-of-type(2){right:-6px;top:-6px}.selection i:nth-of-type(3){left:-6px;bottom:-6px}.selection i:nth-of-type(4){right:-6px;bottom:-6px}\n</style>\n</head>\n<body>\n<div class=\"selection\" role=\"img\" aria-label=\"Illustration of a selected canvas object\"><div></div><i></i><i></i><i></i><i></i></div>\n</body>\n</html>"
+        }
+      ],
+      "technology": "边框 + 定位控制点",
+      "usage": "画布编辑器、图形工具",
+      "caution": "真实控制点需要键盘操作和可访问名称，示例仅展示外观。"
     }
   ]
 };

@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="60 种 UI 视觉与交互效果的本地图鉴，包含术语说明、参考图片、代码和 AI 提示词。">
+  <title>UI Atlas · 界面效果图鉴</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="catalog-data.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <div class="ambient ambient-blue" aria-hidden="true"></div>
+  <div class="ambient ambient-violet" aria-hidden="true"></div>
+  <div class="desktop">
+    <aside class="sidebar" id="sidebar" aria-label="效果索引">
+      <a class="brand" href="#effect-012" aria-label="UI Atlas 首页">
+        <span class="brand-icon" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span>UI Atlas<small>界面效果图鉴</small></span>
+        <span class="edition">01</span>
+      </a>
+      <div class="sidebar-tools">
+        <label class="search-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>
+          <input id="search" type="search" placeholder="搜索效果、术语或技术…" aria-label="搜索效果、术语或技术" autocomplete="off">
+          <kbd aria-hidden="true">Ctrl K</kbd>
+        </label>
+        <label class="category-label" for="category">组件分类 <span>FILTER</span></label>
+        <select id="category" aria-label="按组件分类"><option value="">全部分类</option></select>
+      </div>
+      <div class="index-heading"><span>效果索引</span><span id="result-count" role="status" aria-live="polite"></span></div>
+      <nav class="catalog" id="catalog" aria-label="选择效果"></nav>
+      <div id="empty-results" class="empty-results" hidden>
+        <p>没有找到匹配的效果</p>
+        <button id="reset-search" type="button">清除筛选</button>
+      </div>
+      <footer class="sidebar-footer">
+        <span class="online-dot" aria-hidden="true"></span>
+        <span>本地资源 · 无外部依赖</span>
+        <a href="UI设计效果术语手册.md" title="阅读 Markdown 完整手册" aria-label="阅读 Markdown 完整手册">MD ↗</a>
+      </footer>
+    </aside>
+    <div class="workspace">
+      <header class="toolbar">
+        <button class="mobile-menu icon-button" id="menu-button" type="button" aria-controls="sidebar" aria-expanded="false" aria-label="展开效果索引">☰</button>
+        <div class="breadcrumb"><span>设计资源库</span><span aria-hidden="true">/</span><strong id="breadcrumb">效果详情</strong></div>
+        <div class="toolbar-right"><span class="material-badge" title="网页通过 CSS 模拟亚克力材质，不是系统级窗口透视"><span aria-hidden="true">◈</span> ACRYLIC EDITION</span><a href="UI设计效果术语手册.md">完整手册 ↗</a></div>
+      </header>
+      <main id="main" tabindex="-1">
+        <div class="page-intro"><span class="eyebrow">THE INTERFACE COLLECTION</span><span id="position" class="mono"></span></div>
+        <div class="title-row">
+          <div><p class="effect-english" id="effect-english"></p><h1 id="effect-title" tabindex="-1">正在读取图鉴…</h1></div>
+          <span class="effect-number" id="effect-number" aria-hidden="true"></span>
+        </div>
+        <div class="effect-meta"><span id="effect-category" class="tag"></span><span class="meta-dot" aria-hidden="true">·</span><span id="effect-languages"></span><span class="meta-dot" aria-hidden="true">·</span><span id="image-count"></span></div>
+        <nav class="section-nav" aria-label="本条目章节"><a href="#overview" data-section="overview">概览说明</a><a href="#references" data-section="references">视觉参考</a><a href="#code" data-section="code">代码示例</a><a href="#ai" data-section="ai">AI 提示词 <span aria-hidden="true">✦</span></a></nav>
+        <section id="overview" class="overview" aria-labelledby="overview-heading">
+          <div class="section-heading"><h2 id="overview-heading"><span class="heading-mark" aria-hidden="true"></span>效果说明</h2><span class="eyebrow">OVERVIEW</span></div>
+          <p id="description" class="description"></p>
+          <div class="spec-grid">
+            <div><span class="spec-label">核心实现</span><p id="technology"></p></div>
+            <div><span class="spec-label">适用场景</span><p id="usage"></p></div>
+          </div>
+        </section>
+        <section id="references" aria-labelledby="references-heading">
+          <div class="section-heading"><h2 id="references-heading"><span class="heading-mark" aria-hidden="true"></span>视觉参考</h2><span class="section-note">点击大图放大预览</span></div>
+          <div class="gallery">
+            <button type="button" class="hero-image" id="open-preview" aria-label="放大当前参考图片">
+              <img id="featured-image" alt="">
+              <span class="image-label">REFERENCE ONLY</span><span class="zoom-label" aria-hidden="true">⤢</span>
+            </button>
+            <div class="gallery-bottom"><p id="image-caption"></p><span id="image-position" class="mono"></span></div>
+            <div id="thumbnails" class="thumbnails" role="group" aria-label="切换参考图片"></div>
+          </div>
+          <p class="disclaimer">图片为原网页的搜索缩略图，仅作视觉参考，并非代码实测截图。版权归原作者，再利用前请核实授权。</p>
+        </section>
+        <section id="code" aria-labelledby="code-heading">
+          <div class="section-heading"><h2 id="code-heading"><span class="heading-mark" aria-hidden="true"></span>代码示例</h2><span id="code-count" class="section-note"></span></div>
+          <div class="code-panel">
+            <div class="code-toolbar"><div id="code-tabs" role="tablist" aria-label="代码片段"></div><button id="copy-code" class="copy-button" type="button">复制代码</button></div>
+            <div id="code-content" role="tabpanel" tabindex="0"><pre><code id="code-text"></code></pre></div>
+          </div>
+          <p class="disclaimer">保留原始代码片段；未在此页面执行。使用前请补齐组件结构、依赖与状态管理，并验证浏览器兼容性。</p>
+          <div class="analysis-card"><h3>效果解析</h3><p id="analysis"></p></div>
+          <div class="caution"><span aria-hidden="true">ⓘ</span><p id="caution"></p></div>
+        </section>
+        <section id="ai" class="ai-card" aria-labelledby="ai-heading">
+          <div class="section-heading"><h2 id="ai-heading"><span aria-hidden="true">✦</span> 用 AI 探索这个效果</h2><span class="eyebrow">PROMPT KIT</span></div>
+          <p class="section-note">使用准确的英文术语，让生成结果更接近你的设计意图。</p>
+          <div class="keyword-row"><span>效果关键词</span><code id="ai-keyword"></code></div>
+          <p class="prompt" id="ai-prompt"></p>
+          <div class="ai-bottom"><span>整理补充的提示词模板 · 非实测结果</span><button id="copy-prompt" class="copy-button" type="button">复制提示词 ↗</button></div>
+        </section>
+        <div class="effect-pagination"><a id="previous-effect"><span>← 上一个效果</span><strong></strong></a><a id="next-effect"><span>下一个效果 →</span><strong></strong></a></div>
+        <footer class="page-footer"><span>UI ATLAS <span aria-hidden="true">/</span> 60 种视觉与交互灵感</span><span>为设计与开发而整理</span></footer>
+      </main>
+      <noscript><p class="fatal-error">此图鉴需要启用 JavaScript。你也可以直接阅读 <a href="UI设计效果术语手册.md">Markdown 完整手册</a>。</p></noscript>
+      <p class="fatal-error" id="fatal-error" role="alert" hidden></p>
+    </div>
+  </div>
+  <dialog id="image-dialog" aria-label="参考图片放大预览">
+    <div class="dialog-toolbar"><span id="dialog-position" class="mono"></span><button id="close-preview" class="icon-button" type="button" aria-label="关闭图片预览">✕</button></div>
+    <div class="dialog-image-wrap"><img id="dialog-image" alt=""></div>
+    <p id="dialog-caption"></p>
+    <div class="dialog-footer"><button id="previous-image" type="button">← 上一张</button><span>方向键切换 · Esc 关闭</span><button id="next-image" type="button">下一张 →</button></div>
+  </dialog>
+  <div id="notification" class="notification" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

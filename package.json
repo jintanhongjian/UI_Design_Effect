@@ -1,0 +1,8 @@
+{
+  "name": "ui-design-effect",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build-catalog.cjs",
+    "test": "node --test scripts/catalog.test.cjs"
+  }
+}
